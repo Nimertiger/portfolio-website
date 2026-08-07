@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moderator Dashboard | ProfRate</title>
+  <link rel="stylesheet" href="Styles.css"> 
+  <link rel="stylesheet" href="moderator.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="nav-container">
+    <div class="logo">PROFRATE</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="find_prof.html">Find Professor</a>
+      <a href="find_dep.html">Find Department</a>
+      <a href="rate_prof.html">Rate Professor</a>
+      <a href="add_prof.html">Add Professor</a>
+      <a href="moderator.html" class="active">Moderator</a>
+    </nav>
+    <div class="auth-buttons">
+      <a href="index.html" id="logout" class="btn-signin">Log Out</a>
+    </div>
+  </div>
+</header>
+
+<section class="moderator-dashboard">
+  <h2>Moderator Dashboard</h2>
+  <p>Manage all student reviews below.</p>
+
+  <div id="reviewsList" class="reviews-list">
+    <p class="placeholder">Loading reviews...</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 ProfRate. All rights reserved.</p>
+</footer>
+
+<script src="moderator.js"></script>
+</body>
+</html>

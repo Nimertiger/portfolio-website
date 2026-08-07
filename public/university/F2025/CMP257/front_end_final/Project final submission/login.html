@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<head>
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Sign In | ProfRate</title>
+ <link rel="stylesheet" href="signinStyles.css">
+ <title>Sign In | ProfRate</title>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="nav-container">
+    <div class="logo">PROFRATE</div>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="find_prof.html">Find Professor</a>
+      <a href="find_dep.html">Find Department</a>
+      <a href="rate_prof.html">Rate Professor</a>
+      <a href="add_prof.html">Add Professor</a>
+    </nav>
+
+    <div class="auth-buttons">
+      <a href="login.html" class="btn-signin active">Log In</a>
+      <a href="signup.html" class="btn-signup">Sign Up</a>
+    </div>
+  </div>
+</header>
+
+
+ <div class="container">
+   <h1>Log In</h1>
+   <form id="loginForm">
+     <div class="input">
+       <label for="login-email">Email</label> <br>
+       <input type="email" id="login-email" required>
+     </div>
+     <div class="input">
+       <label for="login-password">Password</label> <br>
+       <input type="password" id="login-password" required>
+     </div>
+     <button type="submit" class="btn">Log In</button>
+     <p class="switch-page">Don't have an account? <a href="signup.html">Sign up</a></p>
+   </form>
+ </div>
+
+
+ <script src="script.js"></script>
+</body>
+</html>

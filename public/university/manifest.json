@@ -1,0 +1,3509 @@
+[
+	{
+		"type": "folder",
+		"name": "F2024",
+		"path": "F2024",
+		"children": [
+			{
+				"type": "folder",
+				"name": "calc2",
+				"path": "F2024/calc2",
+				"children": [
+					{
+						"type": "folder",
+						"name": "10",
+						"path": "F2024/calc2/10",
+						"children": [
+							{
+								"type": "file",
+								"name": "Section 10.1.pdf",
+								"path": "F2024/calc2/10/Section 10.1.pdf",
+								"ext": "pdf",
+								"size": "836.8 KB"
+							},
+							{
+								"type": "file",
+								"name": "Section 10.3.pdf",
+								"path": "F2024/calc2/10/Section 10.3.pdf",
+								"ext": "pdf",
+								"size": "865.9 KB"
+							},
+							{
+								"type": "file",
+								"name": "section 10.4.pdf",
+								"path": "F2024/calc2/10/section 10.4.pdf",
+								"ext": "pdf",
+								"size": "2.1 MB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "11",
+						"path": "F2024/calc2/11",
+						"children": [
+							{
+								"type": "file",
+								"name": "11.1.pdf",
+								"path": "F2024/calc2/11/11.1.pdf",
+								"ext": "pdf",
+								"size": "406.0 KB"
+							},
+							{
+								"type": "file",
+								"name": "11.10.pdf",
+								"path": "F2024/calc2/11/11.10.pdf",
+								"ext": "pdf",
+								"size": "2.7 MB"
+							},
+							{
+								"type": "file",
+								"name": "11.11.pdf",
+								"path": "F2024/calc2/11/11.11.pdf",
+								"ext": "pdf",
+								"size": "583.6 KB"
+							},
+							{
+								"type": "file",
+								"name": "11.2.pdf",
+								"path": "F2024/calc2/11/11.2.pdf",
+								"ext": "pdf",
+								"size": "844.1 KB"
+							},
+							{
+								"type": "file",
+								"name": "11.3.pdf",
+								"path": "F2024/calc2/11/11.3.pdf",
+								"ext": "pdf",
+								"size": "535.7 KB"
+							},
+							{
+								"type": "file",
+								"name": "11.4.pdf",
+								"path": "F2024/calc2/11/11.4.pdf",
+								"ext": "pdf",
+								"size": "248.3 KB"
+							},
+							{
+								"type": "file",
+								"name": "11.5.pdf",
+								"path": "F2024/calc2/11/11.5.pdf",
+								"ext": "pdf",
+								"size": "902.3 KB"
+							},
+							{
+								"type": "file",
+								"name": "11.6A.pdf",
+								"path": "F2024/calc2/11/11.6A.pdf",
+								"ext": "pdf",
+								"size": "2.1 MB"
+							},
+							{
+								"type": "file",
+								"name": "11.6B.pdf",
+								"path": "F2024/calc2/11/11.6B.pdf",
+								"ext": "pdf",
+								"size": "2.0 MB"
+							},
+							{
+								"type": "file",
+								"name": "11.8A.pdf",
+								"path": "F2024/calc2/11/11.8A.pdf",
+								"ext": "pdf",
+								"size": "1.9 MB"
+							},
+							{
+								"type": "file",
+								"name": "11.9 representation of functions as power series.pdf",
+								"path": "F2024/calc2/11/11.9 representation of functions as power series.pdf",
+								"ext": "pdf",
+								"size": "2.0 MB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "7",
+						"path": "F2024/calc2/7",
+						"children": [
+							{
+								"type": "file",
+								"name": "basic integration techniques.pdf",
+								"path": "F2024/calc2/7/basic integration techniques.pdf",
+								"ext": "pdf",
+								"size": "2.1 MB"
+							},
+							{
+								"type": "file",
+								"name": "Inequalities-comp-test.pdf",
+								"path": "F2024/calc2/7/Inequalities-comp-test.pdf",
+								"ext": "pdf",
+								"size": "31.3 KB"
+							},
+							{
+								"type": "file",
+								"name": "Section 7.1.pdf",
+								"path": "F2024/calc2/7/Section 7.1.pdf",
+								"ext": "pdf",
+								"size": "2.8 MB"
+							},
+							{
+								"type": "file",
+								"name": "Section 7.2 (1).pdf",
+								"path": "F2024/calc2/7/Section 7.2 (1).pdf",
+								"ext": "pdf",
+								"size": "377.7 KB"
+							},
+							{
+								"type": "file",
+								"name": "Section 7.3 (1).pdf",
+								"path": "F2024/calc2/7/Section 7.3 (1).pdf",
+								"ext": "pdf",
+								"size": "268.2 KB"
+							},
+							{
+								"type": "file",
+								"name": "Section 7.4 (1).pdf",
+								"path": "F2024/calc2/7/Section 7.4 (1).pdf",
+								"ext": "pdf",
+								"size": "218.7 KB"
+							},
+							{
+								"type": "file",
+								"name": "section 7.5.pdf",
+								"path": "F2024/calc2/7/section 7.5.pdf",
+								"ext": "pdf",
+								"size": "125.6 KB"
+							},
+							{
+								"type": "file",
+								"name": "Section 7.8 Part II.pdf",
+								"path": "F2024/calc2/7/Section 7.8 Part II.pdf",
+								"ext": "pdf",
+								"size": "465.1 KB"
+							},
+							{
+								"type": "file",
+								"name": "section 7.8.pdf",
+								"path": "F2024/calc2/7/section 7.8.pdf",
+								"ext": "pdf",
+								"size": "220.7 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "8",
+						"path": "F2024/calc2/8",
+						"children": [
+							{
+								"type": "file",
+								"name": "Sections 8.1, 8.2 (1).pdf",
+								"path": "F2024/calc2/8/Sections 8.1, 8.2 (1).pdf",
+								"ext": "pdf",
+								"size": "209.2 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "mid1",
+						"path": "F2024/calc2/mid1",
+						"children": [
+							{
+								"type": "file",
+								"name": "Key exam 1.pdf",
+								"path": "F2024/calc2/mid1/Key exam 1.pdf",
+								"ext": "pdf",
+								"size": "194.1 KB"
+							},
+							{
+								"type": "file",
+								"name": "Sample Test_A with Solutions.pdf",
+								"path": "F2024/calc2/mid1/Sample Test_A with Solutions.pdf",
+								"ext": "pdf",
+								"size": "91.3 KB"
+							},
+							{
+								"type": "file",
+								"name": "Sample Test_B with Solutions.pdf",
+								"path": "F2024/calc2/mid1/Sample Test_B with Solutions.pdf",
+								"ext": "pdf",
+								"size": "119.1 KB"
+							},
+							{
+								"type": "file",
+								"name": "Sample_Exam1_C_With_Solutions.pdf",
+								"path": "F2024/calc2/mid1/Sample_Exam1_C_With_Solutions.pdf",
+								"ext": "pdf",
+								"size": "159.2 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "mid2",
+						"path": "F2024/calc2/mid2",
+						"children": [
+							{
+								"type": "file",
+								"name": "Sample 2midterm 2 with solutions.pdf",
+								"path": "F2024/calc2/mid2/Sample 2midterm 2 with solutions.pdf",
+								"ext": "pdf",
+								"size": "218.3 KB"
+							},
+							{
+								"type": "file",
+								"name": "Sample 3-midterm 2 with solutions.pdf",
+								"path": "F2024/calc2/mid2/Sample 3-midterm 2 with solutions.pdf",
+								"ext": "pdf",
+								"size": "76.5 KB"
+							},
+							{
+								"type": "file",
+								"name": "Sample exam(1).pdf",
+								"path": "F2024/calc2/mid2/Sample exam(1).pdf",
+								"ext": "pdf",
+								"size": "113.5 KB"
+							},
+							{
+								"type": "file",
+								"name": "Sample1 midterm 2 with solutions.pdf",
+								"path": "F2024/calc2/mid2/Sample1 midterm 2 with solutions.pdf",
+								"ext": "pdf",
+								"size": "68.7 KB"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "folder",
+				"name": "cmp220",
+				"path": "F2024/cmp220",
+				"children": [
+					{
+						"type": "folder",
+						"name": "Final",
+						"path": "F2024/cmp220/Final",
+						"children": [
+							{
+								"type": "folder",
+								"name": ".vscode",
+								"path": "F2024/cmp220/Final/.vscode",
+								"children": [
+									{
+										"type": "file",
+										"name": "launch.json",
+										"path": "F2024/cmp220/Final/.vscode/launch.json",
+										"ext": "json",
+										"size": "1.7 KB"
+									},
+									{
+										"type": "file",
+										"name": "settings.json",
+										"path": "F2024/cmp220/Final/.vscode/settings.json",
+										"ext": "json",
+										"size": "44 B"
+									},
+									{
+										"type": "file",
+										"name": "tasks.json",
+										"path": "F2024/cmp220/Final/.vscode/tasks.json",
+										"ext": "json",
+										"size": "736 B"
+									}
+								]
+							},
+							{
+								"type": "file",
+								"name": "exception_handling.cpp",
+								"path": "F2024/cmp220/Final/exception_handling.cpp",
+								"ext": "cpp",
+								"size": "0 B"
+							},
+							{
+								"type": "file",
+								"name": "final.cpp",
+								"path": "F2024/cmp220/Final/final.cpp",
+								"ext": "cpp",
+								"size": "0 B"
+							},
+							{
+								"type": "file",
+								"name": "input.txt",
+								"path": "F2024/cmp220/Final/input.txt",
+								"ext": "txt",
+								"size": "29 B"
+							},
+							{
+								"type": "file",
+								"name": "io.cpp",
+								"path": "F2024/cmp220/Final/io.cpp",
+								"ext": "cpp",
+								"size": "1.0 KB"
+							},
+							{
+								"type": "file",
+								"name": "output.txt",
+								"path": "F2024/cmp220/Final/output.txt",
+								"ext": "txt",
+								"size": "58 B"
+							},
+							{
+								"type": "file",
+								"name": "overloader.cpp",
+								"path": "F2024/cmp220/Final/overloader.cpp",
+								"ext": "cpp",
+								"size": "0 B"
+							},
+							{
+								"type": "file",
+								"name": "practisefinal.cpp",
+								"path": "F2024/cmp220/Final/practisefinal.cpp",
+								"ext": "cpp",
+								"size": "4.8 KB"
+							},
+							{
+								"type": "file",
+								"name": "question.txt",
+								"path": "F2024/cmp220/Final/question.txt",
+								"ext": "txt",
+								"size": "1.2 KB"
+							},
+							{
+								"type": "file",
+								"name": "quiz2.cpp",
+								"path": "F2024/cmp220/Final/quiz2.cpp",
+								"ext": "cpp",
+								"size": "1.6 KB"
+							},
+							{
+								"type": "file",
+								"name": "templates.cpp",
+								"path": "F2024/cmp220/Final/templates.cpp",
+								"ext": "cpp",
+								"size": "3.1 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "homework",
+						"path": "F2024/cmp220/homework",
+						"children": [
+							{
+								"type": "file",
+								"name": "question_1_homework1.cpp",
+								"path": "F2024/cmp220/homework/question_1_homework1.cpp",
+								"ext": "cpp",
+								"size": "983 B"
+							},
+							{
+								"type": "file",
+								"name": "question_2_homework1.cpp",
+								"path": "F2024/cmp220/homework/question_2_homework1.cpp",
+								"ext": "cpp",
+								"size": "875 B"
+							},
+							{
+								"type": "file",
+								"name": "question_3_homwork1.cpp",
+								"path": "F2024/cmp220/homework/question_3_homwork1.cpp",
+								"ext": "cpp",
+								"size": "1.0 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "homework2",
+						"path": "F2024/cmp220/homework2",
+						"children": [
+							{
+								"type": "file",
+								"name": "car.cpp",
+								"path": "F2024/cmp220/homework2/car.cpp",
+								"ext": "cpp",
+								"size": "1.5 KB"
+							},
+							{
+								"type": "file",
+								"name": "code.cpp",
+								"path": "F2024/cmp220/homework2/code.cpp",
+								"ext": "cpp",
+								"size": "2.4 KB"
+							},
+							{
+								"type": "file",
+								"name": "hw2pic1png.png",
+								"path": "F2024/cmp220/homework2/hw2pic1png.png",
+								"ext": "png",
+								"size": "83.7 KB"
+							},
+							{
+								"type": "file",
+								"name": "hw2pic2.png",
+								"path": "F2024/cmp220/homework2/hw2pic2.png",
+								"ext": "png",
+								"size": "61.6 KB"
+							},
+							{
+								"type": "file",
+								"name": "q3.cpp",
+								"path": "F2024/cmp220/homework2/q3.cpp",
+								"ext": "cpp",
+								"size": "0 B"
+							},
+							{
+								"type": "file",
+								"name": "q3hw3.png",
+								"path": "F2024/cmp220/homework2/q3hw3.png",
+								"ext": "png",
+								"size": "40.6 KB"
+							}
+						]
+					},
+					{
+						"type": "file",
+						"name": "New Text Document (2).txt",
+						"path": "F2024/cmp220/New Text Document (2).txt",
+						"ext": "txt",
+						"size": "0 B"
+					},
+					{
+						"type": "file",
+						"name": "New Text Document.txt",
+						"path": "F2024/cmp220/New Text Document.txt",
+						"ext": "txt",
+						"size": "135 B"
+					}
+				]
+			},
+			{
+				"type": "folder",
+				"name": "eco202",
+				"path": "F2024/eco202",
+				"children": [
+					{
+						"type": "file",
+						"name": "Addl Questions.pdf",
+						"path": "F2024/eco202/Addl Questions.pdf",
+						"ext": "pdf",
+						"size": "136.5 KB"
+					},
+					{
+						"type": "file",
+						"name": "Addl Review Qs MT2.pdf",
+						"path": "F2024/eco202/Addl Review Qs MT2.pdf",
+						"ext": "pdf",
+						"size": "76.6 KB"
+					},
+					{
+						"type": "folder",
+						"name": "ch 32",
+						"path": "F2024/eco202/ch 32",
+						"children": [
+							{
+								"type": "file",
+								"name": "Chp 32 Open Economy Macroeconomics - BC.pdf",
+								"path": "F2024/eco202/ch 32/Chp 32 Open Economy Macroeconomics - BC.pdf",
+								"ext": "pdf",
+								"size": "1.1 MB"
+							},
+							{
+								"type": "file",
+								"name": "Chp 32 Practice Qs.pdf",
+								"path": "F2024/eco202/ch 32/Chp 32 Practice Qs.pdf",
+								"ext": "pdf",
+								"size": "114.7 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "ch 33",
+						"path": "F2024/eco202/ch 33",
+						"children": [
+							{
+								"type": "file",
+								"name": "Chp 33 A Macroeconomic Theory of Open Economy.pdf",
+								"path": "F2024/eco202/ch 33/Chp 33 A Macroeconomic Theory of Open Economy.pdf",
+								"ext": "pdf",
+								"size": "876.1 KB"
+							},
+							{
+								"type": "file",
+								"name": "Chp 33 Practice Qs.pdf",
+								"path": "F2024/eco202/ch 33/Chp 33 Practice Qs.pdf",
+								"ext": "pdf",
+								"size": "112.2 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "ch 34",
+						"path": "F2024/eco202/ch 34",
+						"children": [
+							{
+								"type": "file",
+								"name": "Chp 34 Agg Demand and Agg Supply.pdf",
+								"path": "F2024/eco202/ch 34/Chp 34 Agg Demand and Agg Supply.pdf",
+								"ext": "pdf",
+								"size": "1.5 MB"
+							},
+							{
+								"type": "file",
+								"name": "Chp 34 Practice Qs.pdf",
+								"path": "F2024/eco202/ch 34/Chp 34 Practice Qs.pdf",
+								"ext": "pdf",
+								"size": "139.8 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "ch1",
+						"path": "F2024/eco202/ch1",
+						"children": [
+							{
+								"type": "file",
+								"name": "Chp 1_Practice Q.pdf",
+								"path": "F2024/eco202/ch1/Chp 1_Practice Q.pdf",
+								"ext": "pdf",
+								"size": "104.2 KB"
+							},
+							{
+								"type": "file",
+								"name": "Chp 1_Practice Q.xopp",
+								"path": "F2024/eco202/ch1/Chp 1_Practice Q.xopp",
+								"ext": "xopp",
+								"size": "57.4 KB"
+							},
+							{
+								"type": "file",
+								"name": "Chp_1_Ten Principles of Economics - Tagged.pdf",
+								"path": "F2024/eco202/ch1/Chp_1_Ten Principles of Economics - Tagged.pdf",
+								"ext": "pdf",
+								"size": "574.5 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "ch2",
+						"path": "F2024/eco202/ch2",
+						"children": [
+							{
+								"type": "file",
+								"name": ".Chp 2_Practice Qs.autosave.xopp",
+								"path": "F2024/eco202/ch2/.Chp 2_Practice Qs.autosave.xopp",
+								"ext": "xopp",
+								"size": "61.6 KB"
+							},
+							{
+								"type": "file",
+								"name": "Chp 2_Practice Qs.pdf",
+								"path": "F2024/eco202/ch2/Chp 2_Practice Qs.pdf",
+								"ext": "pdf",
+								"size": "308.7 KB"
+							},
+							{
+								"type": "file",
+								"name": "Chp 2_Practice Qs.xopp",
+								"path": "F2024/eco202/ch2/Chp 2_Practice Qs.xopp",
+								"ext": "xopp",
+								"size": "61.6 KB"
+							},
+							{
+								"type": "file",
+								"name": "Chp_2_Thinking Like an Economist(1) - Tagged.pdf",
+								"path": "F2024/eco202/ch2/Chp_2_Thinking Like an Economist(1) - Tagged.pdf",
+								"ext": "pdf",
+								"size": "774.5 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "ch23",
+						"path": "F2024/eco202/ch23",
+						"children": [
+							{
+								"type": "file",
+								"name": "Chp 23_Measuring A Nation's Income(1)(1).pdf",
+								"path": "F2024/eco202/ch23/Chp 23_Measuring A Nation's Income(1)(1).pdf",
+								"ext": "pdf",
+								"size": "472.0 KB"
+							},
+							{
+								"type": "file",
+								"name": "Chp 23_Practice Qs.pdf",
+								"path": "F2024/eco202/ch23/Chp 23_Practice Qs.pdf",
+								"ext": "pdf",
+								"size": "116.4 KB"
+							},
+							{
+								"type": "file",
+								"name": "Chp 23_Practice Qs.xopp",
+								"path": "F2024/eco202/ch23/Chp 23_Practice Qs.xopp",
+								"ext": "xopp",
+								"size": "28.9 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "ch24",
+						"path": "F2024/eco202/ch24",
+						"children": [
+							{
+								"type": "file",
+								"name": "Chp 24_Measuring Cost of Living(1).pdf",
+								"path": "F2024/eco202/ch24/Chp 24_Measuring Cost of Living(1).pdf",
+								"ext": "pdf",
+								"size": "493.9 KB"
+							},
+							{
+								"type": "file",
+								"name": "Chp 24_Practice Qs.pdf",
+								"path": "F2024/eco202/ch24/Chp 24_Practice Qs.pdf",
+								"ext": "pdf",
+								"size": "116.8 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "ch25",
+						"path": "F2024/eco202/ch25",
+						"children": [
+							{
+								"type": "file",
+								"name": "Chp 25_Practice Qs.pdf",
+								"path": "F2024/eco202/ch25/Chp 25_Practice Qs.pdf",
+								"ext": "pdf",
+								"size": "108.4 KB"
+							},
+							{
+								"type": "file",
+								"name": "Chp 25_Production and Growth.pdf",
+								"path": "F2024/eco202/ch25/Chp 25_Production and Growth.pdf",
+								"ext": "pdf",
+								"size": "1.4 MB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "ch26",
+						"path": "F2024/eco202/ch26",
+						"children": [
+							{
+								"type": "file",
+								"name": "Chp 26 Saving, Investment and Financial System.pdf",
+								"path": "F2024/eco202/ch26/Chp 26 Saving, Investment and Financial System.pdf",
+								"ext": "pdf",
+								"size": "643.6 KB"
+							},
+							{
+								"type": "file",
+								"name": "Chp 26_Practice Qs.pdf",
+								"path": "F2024/eco202/ch26/Chp 26_Practice Qs.pdf",
+								"ext": "pdf",
+								"size": "122.3 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "ch29",
+						"path": "F2024/eco202/ch29",
+						"children": [
+							{
+								"type": "file",
+								"name": "Chp 29 Unemployment.pdf",
+								"path": "F2024/eco202/ch29/Chp 29 Unemployment.pdf",
+								"ext": "pdf",
+								"size": "580.0 KB"
+							},
+							{
+								"type": "file",
+								"name": "Chp 29_Practice Qs.pdf",
+								"path": "F2024/eco202/ch29/Chp 29_Practice Qs.pdf",
+								"ext": "pdf",
+								"size": "149.1 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "ch30",
+						"path": "F2024/eco202/ch30",
+						"children": [
+							{
+								"type": "file",
+								"name": "Chp 30 _ Practice Qs.pdf",
+								"path": "F2024/eco202/ch30/Chp 30 _ Practice Qs.pdf",
+								"ext": "pdf",
+								"size": "146.8 KB"
+							},
+							{
+								"type": "file",
+								"name": "Chp 30 Monetary System.pdf",
+								"path": "F2024/eco202/ch30/Chp 30 Monetary System.pdf",
+								"ext": "pdf",
+								"size": "646.3 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "ch31",
+						"path": "F2024/eco202/ch31",
+						"children": [
+							{
+								"type": "file",
+								"name": "Chp 31 Money Growth and Inflation.pdf",
+								"path": "F2024/eco202/ch31/Chp 31 Money Growth and Inflation.pdf",
+								"ext": "pdf",
+								"size": "314.0 KB"
+							},
+							{
+								"type": "file",
+								"name": "Chp 31_Practice Qs.pdf",
+								"path": "F2024/eco202/ch31/Chp 31_Practice Qs.pdf",
+								"ext": "pdf",
+								"size": "201.7 KB"
+							},
+							{
+								"type": "file",
+								"name": "Price-Prediction (1).pdf",
+								"path": "F2024/eco202/ch31/Price-Prediction (1).pdf",
+								"ext": "pdf",
+								"size": "282.5 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "ch4",
+						"path": "F2024/eco202/ch4",
+						"children": [
+							{
+								"type": "file",
+								"name": "Chp 4_Practce Qs (1).pdf",
+								"path": "F2024/eco202/ch4/Chp 4_Practce Qs (1).pdf",
+								"ext": "pdf",
+								"size": "207.5 KB"
+							},
+							{
+								"type": "file",
+								"name": "Chp04_The Market Forces of Supply and  Demand.pdf",
+								"path": "F2024/eco202/ch4/Chp04_The Market Forces of Supply and  Demand.pdf",
+								"ext": "pdf",
+								"size": "1.8 MB"
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"type": "folder",
+		"name": "F2025",
+		"path": "F2025",
+		"children": [
+			{
+				"type": "folder",
+				"name": "CMP251",
+				"path": "F2025/CMP251",
+				"children": [
+					{
+						"type": "file",
+						"name": "HOMEWORK_Q1.asm",
+						"path": "F2025/CMP251/HOMEWORK_Q1.asm",
+						"ext": "asm",
+						"size": "425 B"
+					},
+					{
+						"type": "file",
+						"name": "HOMEWORK_Q2.asm",
+						"path": "F2025/CMP251/HOMEWORK_Q2.asm",
+						"ext": "asm",
+						"size": "694 B"
+					},
+					{
+						"type": "file",
+						"name": "HOMEWORK_Q3.asm",
+						"path": "F2025/CMP251/HOMEWORK_Q3.asm",
+						"ext": "asm",
+						"size": "802 B"
+					},
+					{
+						"type": "folder",
+						"name": "HW2",
+						"path": "F2025/CMP251/HW2",
+						"children": [
+							{
+								"type": "file",
+								"name": "New Text Document.txt",
+								"path": "F2025/CMP251/HW2/New Text Document.txt",
+								"ext": "txt",
+								"size": "0 B"
+							},
+							{
+								"type": "file",
+								"name": "Q1.asm",
+								"path": "F2025/CMP251/HW2/Q1.asm",
+								"ext": "asm",
+								"size": "1.7 KB"
+							},
+							{
+								"type": "file",
+								"name": "Q2.asm",
+								"path": "F2025/CMP251/HW2/Q2.asm",
+								"ext": "asm",
+								"size": "1.3 KB"
+							},
+							{
+								"type": "file",
+								"name": "Q3.asm",
+								"path": "F2025/CMP251/HW2/Q3.asm",
+								"ext": "asm",
+								"size": "1.2 KB"
+							},
+							{
+								"type": "file",
+								"name": "Q4.asm",
+								"path": "F2025/CMP251/HW2/Q4.asm",
+								"ext": "asm",
+								"size": "1.6 KB"
+							},
+							{
+								"type": "file",
+								"name": "Q5.asm",
+								"path": "F2025/CMP251/HW2/Q5.asm",
+								"ext": "asm",
+								"size": "4.5 KB"
+							}
+						]
+					},
+					{
+						"type": "file",
+						"name": "redoing_Labs.asm",
+						"path": "F2025/CMP251/redoing_Labs.asm",
+						"ext": "asm",
+						"size": "2.6 KB"
+					}
+				]
+			},
+			{
+				"type": "folder",
+				"name": "CMP257",
+				"path": "F2025/CMP257",
+				"children": [
+					{
+						"type": "folder",
+						"name": "27",
+						"path": "F2025/CMP257/27",
+						"children": [
+							{
+								"type": "file",
+								"name": "add_prof.html",
+								"path": "F2025/CMP257/27/add_prof.html",
+								"ext": "html",
+								"size": "1.8 KB"
+							},
+							{
+								"type": "folder",
+								"name": "css",
+								"path": "F2025/CMP257/27/css",
+								"children": [
+									{
+										"type": "file",
+										"name": "signinStyles.css",
+										"path": "F2025/CMP257/27/css/signinStyles.css",
+										"ext": "css",
+										"size": "3.0 KB"
+									},
+									{
+										"type": "file",
+										"name": "Styles.css",
+										"path": "F2025/CMP257/27/css/Styles.css",
+										"ext": "css",
+										"size": "8.9 KB"
+									}
+								]
+							},
+							{
+								"type": "file",
+								"name": "find_dep.html",
+								"path": "F2025/CMP257/27/find_dep.html",
+								"ext": "html",
+								"size": "2.7 KB"
+							},
+							{
+								"type": "file",
+								"name": "find_prof.html",
+								"path": "F2025/CMP257/27/find_prof.html",
+								"ext": "html",
+								"size": "1.3 KB"
+							},
+							{
+								"type": "file",
+								"name": "index.html",
+								"path": "F2025/CMP257/27/index.html",
+								"ext": "html",
+								"size": "1.9 KB"
+							},
+							{
+								"type": "folder",
+								"name": "js",
+								"path": "F2025/CMP257/27/js",
+								"children": [
+									{
+										"type": "file",
+										"name": "add_prof_script.js",
+										"path": "F2025/CMP257/27/js/add_prof_script.js",
+										"ext": "js",
+										"size": "502 B"
+									},
+									{
+										"type": "file",
+										"name": "find_dep_script.js",
+										"path": "F2025/CMP257/27/js/find_dep_script.js",
+										"ext": "js",
+										"size": "339 B"
+									},
+									{
+										"type": "file",
+										"name": "rate_prof_script.js",
+										"path": "F2025/CMP257/27/js/rate_prof_script.js",
+										"ext": "js",
+										"size": "0 B"
+									},
+									{
+										"type": "file",
+										"name": "script.js",
+										"path": "F2025/CMP257/27/js/script.js",
+										"ext": "js",
+										"size": "1.5 KB"
+									}
+								]
+							},
+							{
+								"type": "file",
+								"name": "login.html",
+								"path": "F2025/CMP257/27/login.html",
+								"ext": "html",
+								"size": "1.4 KB"
+							},
+							{
+								"type": "file",
+								"name": "rate_prof.html",
+								"path": "F2025/CMP257/27/rate_prof.html",
+								"ext": "html",
+								"size": "2.4 KB"
+							},
+							{
+								"type": "file",
+								"name": "signup.html",
+								"path": "F2025/CMP257/27/signup.html",
+								"ext": "html",
+								"size": "1.5 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "demodemo",
+						"path": "F2025/CMP257/demodemo",
+						"children": [
+							{
+								"type": "folder",
+								"name": "ProfRate-main",
+								"path": "F2025/CMP257/demodemo/ProfRate-main",
+								"children": [
+									{
+										"type": "file",
+										"name": ".gitattributes",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/.gitattributes",
+										"ext": "",
+										"size": "66 B"
+									},
+									{
+										"type": "file",
+										"name": "add_prof_script.js",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/add_prof_script.js",
+										"ext": "js",
+										"size": "980 B"
+									},
+									{
+										"type": "folder",
+										"name": "Database",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/Database",
+										"children": [
+											{
+												"type": "file",
+												"name": "profratedb.sql",
+												"path": "F2025/CMP257/demodemo/ProfRate-main/Database/profratedb.sql",
+												"ext": "sql",
+												"size": "7.7 KB"
+											}
+										]
+									},
+									{
+										"type": "file",
+										"name": "database_setup.sql",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/database_setup.sql",
+										"ext": "sql",
+										"size": "344 B"
+									},
+									{
+										"type": "file",
+										"name": "DatabaseConnection.java",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/DatabaseConnection.java",
+										"ext": "java",
+										"size": "4.1 KB"
+									},
+									{
+										"type": "file",
+										"name": "find_dep_script.js",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/find_dep_script.js",
+										"ext": "js",
+										"size": "3.5 KB"
+									},
+									{
+										"type": "file",
+										"name": "find_prof.js",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/find_prof.js",
+										"ext": "js",
+										"size": "2.1 KB"
+									},
+									{
+										"type": "file",
+										"name": "moderator_signin.js",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/moderator_signin.js",
+										"ext": "js",
+										"size": "827 B"
+									},
+									{
+										"type": "file",
+										"name": "moderator.css",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/moderator.css",
+										"ext": "css",
+										"size": "819 B"
+									},
+									{
+										"type": "file",
+										"name": "moderator.html",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/moderator.html",
+										"ext": "html",
+										"size": "1.2 KB"
+									},
+									{
+										"type": "file",
+										"name": "moderator.js",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/moderator.js",
+										"ext": "js",
+										"size": "1.4 KB"
+									},
+									{
+										"type": "file",
+										"name": "moderatorLogin.html",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/moderatorLogin.html",
+										"ext": "html",
+										"size": "1.8 KB"
+									},
+									{
+										"type": "folder",
+										"name": "pages",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/pages",
+										"children": [
+											{
+												"type": "file",
+												"name": "add_prof.html",
+												"path": "F2025/CMP257/demodemo/ProfRate-main/pages/add_prof.html",
+												"ext": "html",
+												"size": "1.7 KB"
+											},
+											{
+												"type": "file",
+												"name": "find_dep.html",
+												"path": "F2025/CMP257/demodemo/ProfRate-main/pages/find_dep.html",
+												"ext": "html",
+												"size": "2.7 KB"
+											},
+											{
+												"type": "file",
+												"name": "find_prof.html",
+												"path": "F2025/CMP257/demodemo/ProfRate-main/pages/find_prof.html",
+												"ext": "html",
+												"size": "1.3 KB"
+											},
+											{
+												"type": "file",
+												"name": "index.html",
+												"path": "F2025/CMP257/demodemo/ProfRate-main/pages/index.html",
+												"ext": "html",
+												"size": "1.9 KB"
+											},
+											{
+												"type": "file",
+												"name": "login.html",
+												"path": "F2025/CMP257/demodemo/ProfRate-main/pages/login.html",
+												"ext": "html",
+												"size": "1.3 KB"
+											},
+											{
+												"type": "file",
+												"name": "rate_prof.html",
+												"path": "F2025/CMP257/demodemo/ProfRate-main/pages/rate_prof.html",
+												"ext": "html",
+												"size": "2.3 KB"
+											},
+											{
+												"type": "file",
+												"name": "README.md",
+												"path": "F2025/CMP257/demodemo/ProfRate-main/pages/README.md",
+												"ext": "md",
+												"size": "459 B"
+											},
+											{
+												"type": "file",
+												"name": "signinStyles.css",
+												"path": "F2025/CMP257/demodemo/ProfRate-main/pages/signinStyles.css",
+												"ext": "css",
+												"size": "2.8 KB"
+											},
+											{
+												"type": "file",
+												"name": "signup.html",
+												"path": "F2025/CMP257/demodemo/ProfRate-main/pages/signup.html",
+												"ext": "html",
+												"size": "1.4 KB"
+											},
+											{
+												"type": "file",
+												"name": "Styles.css",
+												"path": "F2025/CMP257/demodemo/ProfRate-main/pages/Styles.css",
+												"ext": "css",
+												"size": "10.8 KB"
+											}
+										]
+									},
+									{
+										"type": "file",
+										"name": "prof.css",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/prof.css",
+										"ext": "css",
+										"size": "941 B"
+									},
+									{
+										"type": "file",
+										"name": "prof.html",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/prof.html",
+										"ext": "html",
+										"size": "2.4 KB"
+									},
+									{
+										"type": "file",
+										"name": "prof.js",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/prof.js",
+										"ext": "js",
+										"size": "3.0 KB"
+									},
+									{
+										"type": "file",
+										"name": "ProfessorOperations.java",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/ProfessorOperations.java",
+										"ext": "java",
+										"size": "957 B"
+									},
+									{
+										"type": "file",
+										"name": "ProfessorServlet.java",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/ProfessorServlet.java",
+										"ext": "java",
+										"size": "1.4 KB"
+									},
+									{
+										"type": "file",
+										"name": "rate_prof_script.js",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/rate_prof_script.js",
+										"ext": "js",
+										"size": "3.3 KB"
+									},
+									{
+										"type": "file",
+										"name": "README.md",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/README.md",
+										"ext": "md",
+										"size": "118 B"
+									},
+									{
+										"type": "file",
+										"name": "script.js",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/script.js",
+										"ext": "js",
+										"size": "2.4 KB"
+									},
+									{
+										"type": "file",
+										"name": "user.html",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/user.html",
+										"ext": "html",
+										"size": "2.3 KB"
+									},
+									{
+										"type": "file",
+										"name": "user.js",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/user.js",
+										"ext": "js",
+										"size": "2.1 KB"
+									},
+									{
+										"type": "file",
+										"name": "UserOperations.java",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/UserOperations.java",
+										"ext": "java",
+										"size": "929 B"
+									},
+									{
+										"type": "file",
+										"name": "UserServlet.java",
+										"path": "F2025/CMP257/demodemo/ProfRate-main/UserServlet.java",
+										"ext": "java",
+										"size": "1.4 KB"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "FINAL",
+						"path": "F2025/CMP257/FINAL",
+						"children": [
+							{
+								"type": "file",
+								"name": "JAV.java",
+								"path": "F2025/CMP257/FINAL/JAV.java",
+								"ext": "java",
+								"size": "2.4 KB"
+							},
+							{
+								"type": "file",
+								"name": "MYSQL.sql",
+								"path": "F2025/CMP257/FINAL/MYSQL.sql",
+								"ext": "sql",
+								"size": "3.8 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "front_end_final",
+						"path": "F2025/CMP257/front_end_final",
+						"children": [
+							{
+								"type": "folder",
+								"name": "Project final submission",
+								"path": "F2025/CMP257/front_end_final/Project final submission",
+								"children": [
+									{
+										"type": "file",
+										"name": "add_prof.html",
+										"path": "F2025/CMP257/front_end_final/Project final submission/add_prof.html",
+										"ext": "html",
+										"size": "1.7 KB"
+									},
+									{
+										"type": "folder",
+										"name": "css",
+										"path": "F2025/CMP257/front_end_final/Project final submission/css",
+										"children": [
+											{
+												"type": "file",
+												"name": "moderator.css",
+												"path": "F2025/CMP257/front_end_final/Project final submission/css/moderator.css",
+												"ext": "css",
+												"size": "818 B"
+											},
+											{
+												"type": "file",
+												"name": "prof.css",
+												"path": "F2025/CMP257/front_end_final/Project final submission/css/prof.css",
+												"ext": "css",
+												"size": "940 B"
+											},
+											{
+												"type": "file",
+												"name": "signinStyles.css",
+												"path": "F2025/CMP257/front_end_final/Project final submission/css/signinStyles.css",
+												"ext": "css",
+												"size": "2.8 KB"
+											},
+											{
+												"type": "file",
+												"name": "Styles.css",
+												"path": "F2025/CMP257/front_end_final/Project final submission/css/Styles.css",
+												"ext": "css",
+												"size": "11.4 KB"
+											}
+										]
+									},
+									{
+										"type": "file",
+										"name": "find_dep.html",
+										"path": "F2025/CMP257/front_end_final/Project final submission/find_dep.html",
+										"ext": "html",
+										"size": "2.7 KB"
+									},
+									{
+										"type": "file",
+										"name": "find_prof.html",
+										"path": "F2025/CMP257/front_end_final/Project final submission/find_prof.html",
+										"ext": "html",
+										"size": "1.3 KB"
+									},
+									{
+										"type": "file",
+										"name": "index.html",
+										"path": "F2025/CMP257/front_end_final/Project final submission/index.html",
+										"ext": "html",
+										"size": "1.9 KB"
+									},
+									{
+										"type": "folder",
+										"name": "js",
+										"path": "F2025/CMP257/front_end_final/Project final submission/js",
+										"children": [
+											{
+												"type": "file",
+												"name": "add_prof_script.js",
+												"path": "F2025/CMP257/front_end_final/Project final submission/js/add_prof_script.js",
+												"ext": "js",
+												"size": "979 B"
+											},
+											{
+												"type": "file",
+												"name": "find_dep_script.js",
+												"path": "F2025/CMP257/front_end_final/Project final submission/js/find_dep_script.js",
+												"ext": "js",
+												"size": "3.5 KB"
+											},
+											{
+												"type": "file",
+												"name": "find_prof.js",
+												"path": "F2025/CMP257/front_end_final/Project final submission/js/find_prof.js",
+												"ext": "js",
+												"size": "2.1 KB"
+											},
+											{
+												"type": "file",
+												"name": "moderator_signin.js",
+												"path": "F2025/CMP257/front_end_final/Project final submission/js/moderator_signin.js",
+												"ext": "js",
+												"size": "826 B"
+											},
+											{
+												"type": "file",
+												"name": "moderator.js",
+												"path": "F2025/CMP257/front_end_final/Project final submission/js/moderator.js",
+												"ext": "js",
+												"size": "2.3 KB"
+											},
+											{
+												"type": "file",
+												"name": "prof_original.js",
+												"path": "F2025/CMP257/front_end_final/Project final submission/js/prof_original.js",
+												"ext": "js",
+												"size": "2.9 KB"
+											},
+											{
+												"type": "file",
+												"name": "prof.js",
+												"path": "F2025/CMP257/front_end_final/Project final submission/js/prof.js",
+												"ext": "js",
+												"size": "3.7 KB"
+											},
+											{
+												"type": "file",
+												"name": "rate_prof_script.js",
+												"path": "F2025/CMP257/front_end_final/Project final submission/js/rate_prof_script.js",
+												"ext": "js",
+												"size": "3.9 KB"
+											},
+											{
+												"type": "file",
+												"name": "script.js",
+												"path": "F2025/CMP257/front_end_final/Project final submission/js/script.js",
+												"ext": "js",
+												"size": "2.4 KB"
+											},
+											{
+												"type": "file",
+												"name": "user.js",
+												"path": "F2025/CMP257/front_end_final/Project final submission/js/user.js",
+												"ext": "js",
+												"size": "2.1 KB"
+											}
+										]
+									},
+									{
+										"type": "file",
+										"name": "login.html",
+										"path": "F2025/CMP257/front_end_final/Project final submission/login.html",
+										"ext": "html",
+										"size": "1.3 KB"
+									},
+									{
+										"type": "file",
+										"name": "moderator.html",
+										"path": "F2025/CMP257/front_end_final/Project final submission/moderator.html",
+										"ext": "html",
+										"size": "1.5 KB"
+									},
+									{
+										"type": "file",
+										"name": "moderatorLogin.html",
+										"path": "F2025/CMP257/front_end_final/Project final submission/moderatorLogin.html",
+										"ext": "html",
+										"size": "1.8 KB"
+									},
+									{
+										"type": "file",
+										"name": "prof.html",
+										"path": "F2025/CMP257/front_end_final/Project final submission/prof.html",
+										"ext": "html",
+										"size": "2.3 KB"
+									},
+									{
+										"type": "file",
+										"name": "rate_prof.html",
+										"path": "F2025/CMP257/front_end_final/Project final submission/rate_prof.html",
+										"ext": "html",
+										"size": "2.3 KB"
+									},
+									{
+										"type": "file",
+										"name": "signup.html",
+										"path": "F2025/CMP257/front_end_final/Project final submission/signup.html",
+										"ext": "html",
+										"size": "1.4 KB"
+									},
+									{
+										"type": "file",
+										"name": "user.html",
+										"path": "F2025/CMP257/front_end_final/Project final submission/user.html",
+										"ext": "html",
+										"size": "2.3 KB"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "HW1",
+						"path": "F2025/CMP257/HW1",
+						"children": [
+							{
+								"type": "file",
+								"name": "index.html",
+								"path": "F2025/CMP257/HW1/index.html",
+								"ext": "html",
+								"size": "1.8 KB"
+							},
+							{
+								"type": "file",
+								"name": "script.js",
+								"path": "F2025/CMP257/HW1/script.js",
+								"ext": "js",
+								"size": "1.7 KB"
+							},
+							{
+								"type": "file",
+								"name": "style.css",
+								"path": "F2025/CMP257/HW1/style.css",
+								"ext": "css",
+								"size": "148 B"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "HW1.1",
+						"path": "F2025/CMP257/HW1.1",
+						"children": [
+							{
+								"type": "file",
+								"name": "index.html",
+								"path": "F2025/CMP257/HW1.1/index.html",
+								"ext": "html",
+								"size": "1.8 KB"
+							},
+							{
+								"type": "file",
+								"name": "script.js",
+								"path": "F2025/CMP257/HW1.1/script.js",
+								"ext": "js",
+								"size": "1.5 KB"
+							},
+							{
+								"type": "file",
+								"name": "style.css",
+								"path": "F2025/CMP257/HW1.1/style.css",
+								"ext": "css",
+								"size": "490 B"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "HW1.2",
+						"path": "F2025/CMP257/HW1.2",
+						"children": [
+							{
+								"type": "file",
+								"name": "index.html",
+								"path": "F2025/CMP257/HW1.2/index.html",
+								"ext": "html",
+								"size": "2.1 KB"
+							},
+							{
+								"type": "file",
+								"name": "script.js",
+								"path": "F2025/CMP257/HW1.2/script.js",
+								"ext": "js",
+								"size": "4.3 KB"
+							},
+							{
+								"type": "file",
+								"name": "style.css",
+								"path": "F2025/CMP257/HW1.2/style.css",
+								"ext": "css",
+								"size": "1005 B"
+							}
+						]
+					},
+					{
+						"type": "file",
+						"name": "HW1.2.zip",
+						"path": "F2025/CMP257/HW1.2.zip",
+						"ext": "zip",
+						"size": "3.1 KB"
+					},
+					{
+						"type": "file",
+						"name": "HW2.java",
+						"path": "F2025/CMP257/HW2.java",
+						"ext": "java",
+						"size": "2.7 KB"
+					},
+					{
+						"type": "folder",
+						"name": "practise",
+						"path": "F2025/CMP257/practise",
+						"children": [
+							{
+								"type": "file",
+								"name": "index.html",
+								"path": "F2025/CMP257/practise/index.html",
+								"ext": "html",
+								"size": "2.2 KB"
+							},
+							{
+								"type": "file",
+								"name": "practise.code-workspace",
+								"path": "F2025/CMP257/practise/practise.code-workspace",
+								"ext": "code-workspace",
+								"size": "185 B"
+							},
+							{
+								"type": "file",
+								"name": "script.js",
+								"path": "F2025/CMP257/practise/script.js",
+								"ext": "js",
+								"size": "1.4 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "ProfRate",
+						"path": "F2025/CMP257/ProfRate",
+						"children": [
+							{
+								"type": "folder",
+								"name": "pages",
+								"path": "F2025/CMP257/ProfRate/pages",
+								"children": [
+									{
+										"type": "file",
+										"name": "find_dep.html",
+										"path": "F2025/CMP257/ProfRate/pages/find_dep.html",
+										"ext": "html",
+										"size": "2.7 KB"
+									},
+									{
+										"type": "file",
+										"name": "rate_prof_script.js",
+										"path": "F2025/CMP257/ProfRate/pages/rate_prof_script.js",
+										"ext": "js",
+										"size": "399 B"
+									}
+								]
+							},
+							{
+								"type": "file",
+								"name": "rate_prof_script.js",
+								"path": "F2025/CMP257/ProfRate/rate_prof_script.js",
+								"ext": "js",
+								"size": "1.2 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "ProfRate_Project",
+						"path": "F2025/CMP257/ProfRate_Project",
+						"children": [
+							{
+								"type": "file",
+								"name": ".classpath",
+								"path": "F2025/CMP257/ProfRate_Project/.classpath",
+								"ext": "",
+								"size": "1.0 KB"
+							},
+							{
+								"type": "file",
+								"name": ".project",
+								"path": "F2025/CMP257/ProfRate_Project/.project",
+								"ext": "",
+								"size": "916 B"
+							},
+							{
+								"type": "folder",
+								"name": ".settings",
+								"path": "F2025/CMP257/ProfRate_Project/.settings",
+								"children": [
+									{
+										"type": "file",
+										"name": ".jsdtscope",
+										"path": "F2025/CMP257/ProfRate_Project/.settings/.jsdtscope",
+										"ext": "",
+										"size": "572 B"
+									},
+									{
+										"type": "file",
+										"name": "org.eclipse.core.resources.prefs",
+										"path": "F2025/CMP257/ProfRate_Project/.settings/org.eclipse.core.resources.prefs",
+										"ext": "prefs",
+										"size": "57 B"
+									},
+									{
+										"type": "file",
+										"name": "org.eclipse.jdt.core.prefs",
+										"path": "F2025/CMP257/ProfRate_Project/.settings/org.eclipse.jdt.core.prefs",
+										"ext": "prefs",
+										"size": "482 B"
+									},
+									{
+										"type": "file",
+										"name": "org.eclipse.wst.common.component",
+										"path": "F2025/CMP257/ProfRate_Project/.settings/org.eclipse.wst.common.component",
+										"ext": "component",
+										"size": "515 B"
+									},
+									{
+										"type": "file",
+										"name": "org.eclipse.wst.common.project.facet.core.xml",
+										"path": "F2025/CMP257/ProfRate_Project/.settings/org.eclipse.wst.common.project.facet.core.xml",
+										"ext": "xml",
+										"size": "345 B"
+									},
+									{
+										"type": "file",
+										"name": "org.eclipse.wst.jsdt.ui.superType.container",
+										"path": "F2025/CMP257/ProfRate_Project/.settings/org.eclipse.wst.jsdt.ui.superType.container",
+										"ext": "container",
+										"size": "49 B"
+									},
+									{
+										"type": "file",
+										"name": "org.eclipse.wst.jsdt.ui.superType.name",
+										"path": "F2025/CMP257/ProfRate_Project/.settings/org.eclipse.wst.jsdt.ui.superType.name",
+										"ext": "name",
+										"size": "6 B"
+									}
+								]
+							},
+							{
+								"type": "folder",
+								"name": "build",
+								"path": "F2025/CMP257/ProfRate_Project/build",
+								"children": [
+									{
+										"type": "folder",
+										"name": "classes",
+										"path": "F2025/CMP257/ProfRate_Project/build/classes",
+										"children": [
+											{
+												"type": "folder",
+												"name": "com",
+												"path": "F2025/CMP257/ProfRate_Project/build/classes/com",
+												"children": [
+													{
+														"type": "folder",
+														"name": "profrate",
+														"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate",
+														"children": [
+															{
+																"type": "folder",
+																"name": "dao",
+																"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/dao",
+																"children": [
+																	{
+																		"type": "file",
+																		"name": "CourseDAO.class",
+																		"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/dao/CourseDAO.class",
+																		"ext": "class",
+																		"size": "2.2 KB"
+																	},
+																	{
+																		"type": "file",
+																		"name": "ModeratorDAO.class",
+																		"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/dao/ModeratorDAO.class",
+																		"ext": "class",
+																		"size": "1.6 KB"
+																	},
+																	{
+																		"type": "file",
+																		"name": "ProfessorDAO.class",
+																		"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/dao/ProfessorDAO.class",
+																		"ext": "class",
+																		"size": "7.0 KB"
+																	},
+																	{
+																		"type": "file",
+																		"name": "ReportDAO.class",
+																		"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/dao/ReportDAO.class",
+																		"ext": "class",
+																		"size": "1.6 KB"
+																	},
+																	{
+																		"type": "file",
+																		"name": "ReviewDAO.class",
+																		"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/dao/ReviewDAO.class",
+																		"ext": "class",
+																		"size": "4.0 KB"
+																	},
+																	{
+																		"type": "file",
+																		"name": "UserDAO.class",
+																		"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/dao/UserDAO.class",
+																		"ext": "class",
+																		"size": "3.4 KB"
+																	}
+																]
+															},
+															{
+																"type": "folder",
+																"name": "model",
+																"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/model",
+																"children": [
+																	{
+																		"type": "file",
+																		"name": "Course.class",
+																		"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/model/Course.class",
+																		"ext": "class",
+																		"size": "1.4 KB"
+																	},
+																	{
+																		"type": "file",
+																		"name": "Professor.class",
+																		"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/model/Professor.class",
+																		"ext": "class",
+																		"size": "1.4 KB"
+																	},
+																	{
+																		"type": "file",
+																		"name": "Report.class",
+																		"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/model/Report.class",
+																		"ext": "class",
+																		"size": "1.6 KB"
+																	},
+																	{
+																		"type": "file",
+																		"name": "Review.class",
+																		"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/model/Review.class",
+																		"ext": "class",
+																		"size": "2.6 KB"
+																	},
+																	{
+																		"type": "file",
+																		"name": "User.class",
+																		"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/model/User.class",
+																		"ext": "class",
+																		"size": "1.5 KB"
+																	}
+																]
+															},
+															{
+																"type": "folder",
+																"name": "servlet",
+																"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/servlet",
+																"children": [
+																	{
+																		"type": "file",
+																		"name": "AddReviewServlet.class",
+																		"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/servlet/AddReviewServlet.class",
+																		"ext": "class",
+																		"size": "3.3 KB"
+																	},
+																	{
+																		"type": "file",
+																		"name": "LoginServlet.class",
+																		"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/servlet/LoginServlet.class",
+																		"ext": "class",
+																		"size": "2.7 KB"
+																	},
+																	{
+																		"type": "file",
+																		"name": "ModeratorLoginServlet.class",
+																		"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/servlet/ModeratorLoginServlet.class",
+																		"ext": "class",
+																		"size": "1.8 KB"
+																	},
+																	{
+																		"type": "file",
+																		"name": "ProfessorServlet.class",
+																		"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/servlet/ProfessorServlet.class",
+																		"ext": "class",
+																		"size": "2.1 KB"
+																	},
+																	{
+																		"type": "file",
+																		"name": "RegisterServlet.class",
+																		"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/servlet/RegisterServlet.class",
+																		"ext": "class",
+																		"size": "2.7 KB"
+																	},
+																	{
+																		"type": "file",
+																		"name": "SearchProfessorServlet.class",
+																		"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/servlet/SearchProfessorServlet.class",
+																		"ext": "class",
+																		"size": "2.3 KB"
+																	},
+																	{
+																		"type": "file",
+																		"name": "SearchProfForRatingServlet.class",
+																		"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/servlet/SearchProfForRatingServlet.class",
+																		"ext": "class",
+																		"size": "2.1 KB"
+																	},
+																	{
+																		"type": "file",
+																		"name": "SearchTopProfessorsServlet.class",
+																		"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/servlet/SearchTopProfessorsServlet.class",
+																		"ext": "class",
+																		"size": "2.4 KB"
+																	}
+																]
+															},
+															{
+																"type": "folder",
+																"name": "util",
+																"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/util",
+																"children": [
+																	{
+																		"type": "file",
+																		"name": "DBConnection.class",
+																		"path": "F2025/CMP257/ProfRate_Project/build/classes/com/profrate/util/DBConnection.class",
+																		"ext": "class",
+																		"size": "4.4 KB"
+																	}
+																]
+															}
+														]
+													}
+												]
+											}
+										]
+									}
+								]
+							},
+							{
+								"type": "folder",
+								"name": "src",
+								"path": "F2025/CMP257/ProfRate_Project/src",
+								"children": [
+									{
+										"type": "folder",
+										"name": "main",
+										"path": "F2025/CMP257/ProfRate_Project/src/main",
+										"children": [
+											{
+												"type": "folder",
+												"name": "java",
+												"path": "F2025/CMP257/ProfRate_Project/src/main/java",
+												"children": [
+													{
+														"type": "folder",
+														"name": "com",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/java/com",
+														"children": [
+															{
+																"type": "folder",
+																"name": "profrate",
+																"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate",
+																"children": [
+																	{
+																		"type": "folder",
+																		"name": "dao",
+																		"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/dao",
+																		"children": [
+																			{
+																				"type": "file",
+																				"name": "CourseDAO.java",
+																				"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/dao/CourseDAO.java",
+																				"ext": "java",
+																				"size": "1002 B"
+																			},
+																			{
+																				"type": "file",
+																				"name": "ModeratorDAO.java",
+																				"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/dao/ModeratorDAO.java",
+																				"ext": "java",
+																				"size": "706 B"
+																			},
+																			{
+																				"type": "file",
+																				"name": "ProfessorDAO.java",
+																				"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/dao/ProfessorDAO.java",
+																				"ext": "java",
+																				"size": "5.8 KB"
+																			},
+																			{
+																				"type": "file",
+																				"name": "ReportDAO.java",
+																				"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/dao/ReportDAO.java",
+																				"ext": "java",
+																				"size": "734 B"
+																			},
+																			{
+																				"type": "file",
+																				"name": "ReviewDAO.java",
+																				"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/dao/ReviewDAO.java",
+																				"ext": "java",
+																				"size": "2.3 KB"
+																			},
+																			{
+																				"type": "file",
+																				"name": "UserDAO.java",
+																				"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/dao/UserDAO.java",
+																				"ext": "java",
+																				"size": "2.3 KB"
+																			}
+																		]
+																	},
+																	{
+																		"type": "folder",
+																		"name": "model",
+																		"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/model",
+																		"children": [
+																			{
+																				"type": "file",
+																				"name": "Course.java",
+																				"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/model/Course.java",
+																				"ext": "java",
+																				"size": "1.0 KB"
+																			},
+																			{
+																				"type": "file",
+																				"name": "Professor.java",
+																				"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/model/Professor.java",
+																				"ext": "java",
+																				"size": "1.1 KB"
+																			},
+																			{
+																				"type": "file",
+																				"name": "Report.java",
+																				"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/model/Report.java",
+																				"ext": "java",
+																				"size": "1.2 KB"
+																			},
+																			{
+																				"type": "file",
+																				"name": "Review.java",
+																				"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/model/Review.java",
+																				"ext": "java",
+																				"size": "2.4 KB"
+																			},
+																			{
+																				"type": "file",
+																				"name": "User.java",
+																				"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/model/User.java",
+																				"ext": "java",
+																				"size": "1.1 KB"
+																			}
+																		]
+																	},
+																	{
+																		"type": "folder",
+																		"name": "servlet",
+																		"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/servlet",
+																		"children": [
+																			{
+																				"type": "file",
+																				"name": "AddReviewServlet.java",
+																				"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/servlet/AddReviewServlet.java",
+																				"ext": "java",
+																				"size": "2.5 KB"
+																			},
+																			{
+																				"type": "file",
+																				"name": "LoginServlet.java",
+																				"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/servlet/LoginServlet.java",
+																				"ext": "java",
+																				"size": "1.5 KB"
+																			},
+																			{
+																				"type": "file",
+																				"name": "ModeratorLoginServlet.java",
+																				"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/servlet/ModeratorLoginServlet.java",
+																				"ext": "java",
+																				"size": "966 B"
+																			},
+																			{
+																				"type": "file",
+																				"name": "ProfessorServlet.java",
+																				"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/servlet/ProfessorServlet.java",
+																				"ext": "java",
+																				"size": "1.2 KB"
+																			},
+																			{
+																				"type": "file",
+																				"name": "RegisterServlet.java",
+																				"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/servlet/RegisterServlet.java",
+																				"ext": "java",
+																				"size": "1.5 KB"
+																			},
+																			{
+																				"type": "file",
+																				"name": "SearchProfessorServlet.java",
+																				"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/servlet/SearchProfessorServlet.java",
+																				"ext": "java",
+																				"size": "1.3 KB"
+																			},
+																			{
+																				"type": "file",
+																				"name": "SearchProfForRatingServlet.java",
+																				"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/servlet/SearchProfForRatingServlet.java",
+																				"ext": "java",
+																				"size": "1.0 KB"
+																			},
+																			{
+																				"type": "file",
+																				"name": "SearchTopProfessorsServlet.java",
+																				"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/servlet/SearchTopProfessorsServlet.java",
+																				"ext": "java",
+																				"size": "1.3 KB"
+																			}
+																		]
+																	},
+																	{
+																		"type": "folder",
+																		"name": "util",
+																		"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/util",
+																		"children": [
+																			{
+																				"type": "file",
+																				"name": "DBConnection.java",
+																				"path": "F2025/CMP257/ProfRate_Project/src/main/java/com/profrate/util/DBConnection.java",
+																				"ext": "java",
+																				"size": "4.5 KB"
+																			}
+																		]
+																	}
+																]
+															}
+														]
+													}
+												]
+											},
+											{
+												"type": "folder",
+												"name": "webapp",
+												"path": "F2025/CMP257/ProfRate_Project/src/main/webapp",
+												"children": [
+													{
+														"type": "file",
+														"name": "add_prof.html",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/add_prof.html",
+														"ext": "html",
+														"size": "1.6 KB"
+													},
+													{
+														"type": "file",
+														"name": "course_details.jsp",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/course_details.jsp",
+														"ext": "jsp",
+														"size": "1.1 KB"
+													},
+													{
+														"type": "file",
+														"name": "course_list.jsp",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/course_list.jsp",
+														"ext": "jsp",
+														"size": "609 B"
+													},
+													{
+														"type": "folder",
+														"name": "css",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/css",
+														"children": [
+															{
+																"type": "file",
+																"name": "moderator.css",
+																"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/css/moderator.css",
+																"ext": "css",
+																"size": "818 B"
+															},
+															{
+																"type": "file",
+																"name": "prof.css",
+																"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/css/prof.css",
+																"ext": "css",
+																"size": "940 B"
+															},
+															{
+																"type": "file",
+																"name": "signinStyles.css",
+																"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/css/signinStyles.css",
+																"ext": "css",
+																"size": "2.8 KB"
+															},
+															{
+																"type": "file",
+																"name": "Styles.css",
+																"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/css/Styles.css",
+																"ext": "css",
+																"size": "10.1 KB"
+															}
+														]
+													},
+													{
+														"type": "file",
+														"name": "find_dep.html",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/find_dep.html",
+														"ext": "html",
+														"size": "2.8 KB"
+													},
+													{
+														"type": "file",
+														"name": "find_prof.html",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/find_prof.html",
+														"ext": "html",
+														"size": "1.4 KB"
+													},
+													{
+														"type": "file",
+														"name": "index.html",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/index.html",
+														"ext": "html",
+														"size": "2.0 KB"
+													},
+													{
+														"type": "folder",
+														"name": "js",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/js",
+														"children": [
+															{
+																"type": "file",
+																"name": "add_prof_script.js",
+																"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/js/add_prof_script.js",
+																"ext": "js",
+																"size": "979 B"
+															},
+															{
+																"type": "file",
+																"name": "find_dep_script.js",
+																"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/js/find_dep_script.js",
+																"ext": "js",
+																"size": "3.5 KB"
+															},
+															{
+																"type": "file",
+																"name": "find_prof.js",
+																"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/js/find_prof.js",
+																"ext": "js",
+																"size": "1.1 KB"
+															},
+															{
+																"type": "file",
+																"name": "moderator_signin.js",
+																"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/js/moderator_signin.js",
+																"ext": "js",
+																"size": "826 B"
+															},
+															{
+																"type": "file",
+																"name": "moderator.js",
+																"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/js/moderator.js",
+																"ext": "js",
+																"size": "2.3 KB"
+															},
+															{
+																"type": "file",
+																"name": "prof_original.js",
+																"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/js/prof_original.js",
+																"ext": "js",
+																"size": "2.9 KB"
+															},
+															{
+																"type": "file",
+																"name": "prof.js",
+																"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/js/prof.js",
+																"ext": "js",
+																"size": "3.7 KB"
+															},
+															{
+																"type": "file",
+																"name": "rate_prof_script.js",
+																"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/js/rate_prof_script.js",
+																"ext": "js",
+																"size": "1.3 KB"
+															},
+															{
+																"type": "file",
+																"name": "script.js",
+																"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/js/script.js",
+																"ext": "js",
+																"size": "2.4 KB"
+															},
+															{
+																"type": "file",
+																"name": "top_professors.js",
+																"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/js/top_professors.js",
+																"ext": "js",
+																"size": "1.2 KB"
+															},
+															{
+																"type": "file",
+																"name": "user.js",
+																"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/js/user.js",
+																"ext": "js",
+																"size": "2.1 KB"
+															}
+														]
+													},
+													{
+														"type": "file",
+														"name": "login_result.jsp",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/login_result.jsp",
+														"ext": "jsp",
+														"size": "406 B"
+													},
+													{
+														"type": "file",
+														"name": "login.html",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/login.html",
+														"ext": "html",
+														"size": "1.5 KB"
+													},
+													{
+														"type": "folder",
+														"name": "META-INF",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/META-INF",
+														"children": [
+															{
+																"type": "file",
+																"name": "MANIFEST.MF",
+																"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/META-INF/MANIFEST.MF",
+																"ext": "mf",
+																"size": "39 B"
+															}
+														]
+													},
+													{
+														"type": "file",
+														"name": "moderator_dashboard.jsp",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/moderator_dashboard.jsp",
+														"ext": "jsp",
+														"size": "191 B"
+													},
+													{
+														"type": "file",
+														"name": "moderator.html",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/moderator.html",
+														"ext": "html",
+														"size": "1.5 KB"
+													},
+													{
+														"type": "file",
+														"name": "moderatorLogin.html",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/moderatorLogin.html",
+														"ext": "html",
+														"size": "2.1 KB"
+													},
+													{
+														"type": "file",
+														"name": "prof.html",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/prof.html",
+														"ext": "html",
+														"size": "2.3 KB"
+													},
+													{
+														"type": "file",
+														"name": "professor_details.jsp",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/professor_details.jsp",
+														"ext": "jsp",
+														"size": "1.5 KB"
+													},
+													{
+														"type": "file",
+														"name": "professors.jsp",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/professors.jsp",
+														"ext": "jsp",
+														"size": "1.0 KB"
+													},
+													{
+														"type": "file",
+														"name": "rate_prof.html",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/rate_prof.html",
+														"ext": "html",
+														"size": "2.6 KB"
+													},
+													{
+														"type": "file",
+														"name": "register_result.jsp",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/register_result.jsp",
+														"ext": "jsp",
+														"size": "423 B"
+													},
+													{
+														"type": "file",
+														"name": "review_success.jsp",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/review_success.jsp",
+														"ext": "jsp",
+														"size": "246 B"
+													},
+													{
+														"type": "file",
+														"name": "signup.html",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/signup.html",
+														"ext": "html",
+														"size": "1.5 KB"
+													},
+													{
+														"type": "file",
+														"name": "user.html",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/user.html",
+														"ext": "html",
+														"size": "2.5 KB"
+													},
+													{
+														"type": "folder",
+														"name": "WEB-INF",
+														"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/WEB-INF",
+														"children": [
+															{
+																"type": "folder",
+																"name": "lib",
+																"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/WEB-INF/lib",
+																"children": [
+																	{
+																		"type": "file",
+																		"name": "mysql-connector-j-9.1.0.jar",
+																		"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/WEB-INF/lib/mysql-connector-j-9.1.0.jar",
+																		"ext": "jar",
+																		"size": "2.5 MB"
+																	},
+																	{
+																		"type": "file",
+																		"name": "servlet-api.jar",
+																		"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/WEB-INF/lib/servlet-api.jar",
+																		"ext": "jar",
+																		"size": "358.4 KB"
+																	}
+																]
+															},
+															{
+																"type": "file",
+																"name": "web.xml",
+																"path": "F2025/CMP257/ProfRate_Project/src/main/webapp/WEB-INF/web.xml",
+																"ext": "xml",
+																"size": "4.0 KB"
+															}
+														]
+													}
+												]
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "schema",
+						"path": "F2025/CMP257/schema",
+						"children": [
+							{
+								"type": "file",
+								"name": "profrate_db_courses.sql",
+								"path": "F2025/CMP257/schema/profrate_db_courses.sql",
+								"ext": "sql",
+								"size": "2.0 KB"
+							},
+							{
+								"type": "file",
+								"name": "profrate_db_moderator.sql",
+								"path": "F2025/CMP257/schema/profrate_db_moderator.sql",
+								"ext": "sql",
+								"size": "1.8 KB"
+							},
+							{
+								"type": "file",
+								"name": "profrate_db_professors.sql",
+								"path": "F2025/CMP257/schema/profrate_db_professors.sql",
+								"ext": "sql",
+								"size": "1.8 KB"
+							},
+							{
+								"type": "file",
+								"name": "profrate_db_reports.sql",
+								"path": "F2025/CMP257/schema/profrate_db_reports.sql",
+								"ext": "sql",
+								"size": "2.0 KB"
+							},
+							{
+								"type": "file",
+								"name": "profrate_db_review_notes.sql",
+								"path": "F2025/CMP257/schema/profrate_db_review_notes.sql",
+								"ext": "sql",
+								"size": "2.1 KB"
+							},
+							{
+								"type": "file",
+								"name": "profrate_db_reviews.sql",
+								"path": "F2025/CMP257/schema/profrate_db_reviews.sql",
+								"ext": "sql",
+								"size": "2.1 KB"
+							},
+							{
+								"type": "file",
+								"name": "profrate_db_users.sql",
+								"path": "F2025/CMP257/schema/profrate_db_users.sql",
+								"ext": "sql",
+								"size": "1.9 KB"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "folder",
+				"name": "COE371L",
+				"path": "F2025/COE371L",
+				"children": [
+					{
+						"type": "file",
+						"name": "Solved_HW1.pka",
+						"path": "F2025/COE371L/Solved_HW1.pka",
+						"ext": "pka",
+						"size": "273.2 KB"
+					}
+				]
+			},
+			{
+				"type": "folder",
+				"name": "QUANT",
+				"path": "F2025/QUANT",
+				"children": [
+					{
+						"type": "file",
+						"name": "app.py",
+						"path": "F2025/QUANT/app.py",
+						"ext": "py",
+						"size": "11.8 KB"
+					}
+				]
+			}
+		]
+	},
+	{
+		"type": "folder",
+		"name": "S2025",
+		"path": "S2025",
+		"children": [
+			{
+				"type": "folder",
+				"name": "DISCRETE",
+				"path": "S2025/DISCRETE",
+				"children": [
+					{
+						"type": "file",
+						"name": "previouseswebsite.txt",
+						"path": "S2025/DISCRETE/previouseswebsite.txt",
+						"ext": "txt",
+						"size": "36 B"
+					}
+				]
+			},
+			{
+				"type": "folder",
+				"name": "LINEAR",
+				"path": "S2025/LINEAR",
+				"children": [
+					{
+						"type": "file",
+						"name": "Syllabus mth221.pdf",
+						"path": "S2025/LINEAR/Syllabus mth221.pdf",
+						"ext": "pdf",
+						"size": "465.1 KB"
+					}
+				]
+			},
+			{
+				"type": "folder",
+				"name": "STA201",
+				"path": "S2025/STA201",
+				"children": [
+					{
+						"type": "file",
+						"name": "Lecture_1_Chapter_1_Definition_20th_Jan.pdf",
+						"path": "S2025/STA201/Lecture_1_Chapter_1_Definition_20th_Jan.pdf",
+						"ext": "pdf",
+						"size": "413.6 KB"
+					},
+					{
+						"type": "file",
+						"name": "Lecture_2_Chapter_2_Graphs_22nd_Jan.pdf",
+						"path": "S2025/STA201/Lecture_2_Chapter_2_Graphs_22nd_Jan.pdf",
+						"ext": "pdf",
+						"size": "2.8 MB"
+					},
+					{
+						"type": "file",
+						"name": "STA201 Syllabus Spring_2025_YZ.pdf",
+						"path": "S2025/STA201/STA201 Syllabus Spring_2025_YZ.pdf",
+						"ext": "pdf",
+						"size": "351.9 KB"
+					}
+				]
+			}
+		]
+	},
+	{
+		"type": "folder",
+		"name": "S2026",
+		"path": "S2026",
+		"children": [
+			{
+				"type": "folder",
+				"name": "COE310",
+				"path": "S2026/COE310",
+				"children": [
+					{
+						"type": "file",
+						"name": "chapter_4.md",
+						"path": "S2026/COE310/chapter_4.md",
+						"ext": "md",
+						"size": "14.0 KB"
+					},
+					{
+						"type": "file",
+						"name": "chapter_5.md",
+						"path": "S2026/COE310/chapter_5.md",
+						"ext": "md",
+						"size": "125 B"
+					},
+					{
+						"type": "file",
+						"name": "chapter_6.md",
+						"path": "S2026/COE310/chapter_6.md",
+						"ext": "md",
+						"size": "0 B"
+					},
+					{
+						"type": "folder",
+						"name": "homeworks",
+						"path": "S2026/COE310/homeworks",
+						"children": [
+							{
+								"type": "file",
+								"name": "clean_folder.sh.txt",
+								"path": "S2026/COE310/homeworks/clean_folder.sh.txt",
+								"ext": "txt",
+								"size": "3.1 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "previouses",
+						"path": "S2026/COE310/previouses",
+						"children": [
+							{
+								"type": "folder",
+								"name": "CMP 310 Previous",
+								"path": "S2026/COE310/previouses/CMP 310 Previous",
+								"children": [
+									{
+										"type": "folder",
+										"name": "Final",
+										"path": "S2026/COE310/previouses/CMP 310 Previous/Final",
+										"children": [
+											{
+												"type": "file",
+												"name": "CMP 310 Final Fall 2024.pdf",
+												"path": "S2026/COE310/previouses/CMP 310 Previous/Final/CMP 310 Final Fall 2024.pdf",
+												"ext": "pdf",
+												"size": "953.4 KB"
+											}
+										]
+									},
+									{
+										"type": "folder",
+										"name": "Midterm 1",
+										"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 1",
+										"children": [
+											{
+												"type": "file",
+												"name": "CMP 310 Midterm 1 Fall 2024.pdf",
+												"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 1/CMP 310 Midterm 1 Fall 2024.pdf",
+												"ext": "pdf",
+												"size": "987.8 KB"
+											}
+										]
+									},
+									{
+										"type": "folder",
+										"name": "Midterm 2",
+										"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2",
+										"children": [
+											{
+												"type": "folder",
+												"name": "Fall 2024 V1",
+												"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V1",
+												"children": [
+													{
+														"type": "file",
+														"name": "1.jpg",
+														"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V1/1.jpg",
+														"ext": "jpg",
+														"size": "51.6 KB"
+													},
+													{
+														"type": "file",
+														"name": "10.jpg",
+														"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V1/10.jpg",
+														"ext": "jpg",
+														"size": "57.1 KB"
+													},
+													{
+														"type": "file",
+														"name": "2.jpg",
+														"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V1/2.jpg",
+														"ext": "jpg",
+														"size": "73.2 KB"
+													},
+													{
+														"type": "file",
+														"name": "3.jpg",
+														"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V1/3.jpg",
+														"ext": "jpg",
+														"size": "83.2 KB"
+													},
+													{
+														"type": "file",
+														"name": "4.jpg",
+														"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V1/4.jpg",
+														"ext": "jpg",
+														"size": "52.1 KB"
+													},
+													{
+														"type": "file",
+														"name": "5.jpg",
+														"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V1/5.jpg",
+														"ext": "jpg",
+														"size": "81.9 KB"
+													},
+													{
+														"type": "file",
+														"name": "6.jpg",
+														"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V1/6.jpg",
+														"ext": "jpg",
+														"size": "76.7 KB"
+													},
+													{
+														"type": "file",
+														"name": "7.jpg",
+														"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V1/7.jpg",
+														"ext": "jpg",
+														"size": "38.3 KB"
+													},
+													{
+														"type": "file",
+														"name": "8.jpg",
+														"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V1/8.jpg",
+														"ext": "jpg",
+														"size": "56.1 KB"
+													},
+													{
+														"type": "file",
+														"name": "9.jpg",
+														"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V1/9.jpg",
+														"ext": "jpg",
+														"size": "76.0 KB"
+													}
+												]
+											},
+											{
+												"type": "folder",
+												"name": "Fall 2024 V2",
+												"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V2",
+												"children": [
+													{
+														"type": "file",
+														"name": "1.jpg",
+														"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V2/1.jpg",
+														"ext": "jpg",
+														"size": "86.5 KB"
+													},
+													{
+														"type": "file",
+														"name": "10.jpg",
+														"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V2/10.jpg",
+														"ext": "jpg",
+														"size": "126.4 KB"
+													},
+													{
+														"type": "file",
+														"name": "11.jpg",
+														"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V2/11.jpg",
+														"ext": "jpg",
+														"size": "70.2 KB"
+													},
+													{
+														"type": "file",
+														"name": "2.jpg",
+														"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V2/2.jpg",
+														"ext": "jpg",
+														"size": "103.4 KB"
+													},
+													{
+														"type": "file",
+														"name": "3.JPG",
+														"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V2/3.JPG",
+														"ext": "jpg",
+														"size": "138.4 KB"
+													},
+													{
+														"type": "file",
+														"name": "4.jpg",
+														"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V2/4.jpg",
+														"ext": "jpg",
+														"size": "121.6 KB"
+													},
+													{
+														"type": "file",
+														"name": "5.jpg",
+														"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V2/5.jpg",
+														"ext": "jpg",
+														"size": "128.3 KB"
+													},
+													{
+														"type": "file",
+														"name": "6.jpg",
+														"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V2/6.jpg",
+														"ext": "jpg",
+														"size": "106.8 KB"
+													},
+													{
+														"type": "file",
+														"name": "7.JPG",
+														"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V2/7.JPG",
+														"ext": "jpg",
+														"size": "64.8 KB"
+													},
+													{
+														"type": "file",
+														"name": "8.jpg",
+														"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V2/8.jpg",
+														"ext": "jpg",
+														"size": "80.6 KB"
+													},
+													{
+														"type": "file",
+														"name": "9.jpg",
+														"path": "S2026/COE310/previouses/CMP 310 Previous/Midterm 2/Fall 2024 V2/9.jpg",
+														"ext": "jpg",
+														"size": "114.9 KB"
+													}
+												]
+											}
+										]
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "Project",
+						"path": "S2026/COE310/Project",
+						"children": [
+							{
+								"type": "folder",
+								"name": "CMP-310-Project",
+								"path": "S2026/COE310/Project/CMP-310-Project",
+								"children": [
+									{
+										"type": "file",
+										"name": ".gitignore",
+										"path": "S2026/COE310/Project/CMP-310-Project/.gitignore",
+										"ext": "",
+										"size": "76 B"
+									},
+									{
+										"type": "file",
+										"name": "OS Script.docx",
+										"path": "S2026/COE310/Project/CMP-310-Project/OS Script.docx",
+										"ext": "docx",
+										"size": "23.3 KB"
+									},
+									{
+										"type": "folder",
+										"name": "Proj Test OS",
+										"path": "S2026/COE310/Project/CMP-310-Project/Proj Test OS",
+										"children": [
+											{
+												"type": "file",
+												"name": "main",
+												"path": "S2026/COE310/Project/CMP-310-Project/Proj Test OS/main",
+												"ext": "",
+												"size": "34.2 KB"
+											},
+											{
+												"type": "file",
+												"name": "main.c",
+												"path": "S2026/COE310/Project/CMP-310-Project/Proj Test OS/main.c",
+												"ext": "c",
+												"size": "14.1 KB"
+											},
+											{
+												"type": "file",
+												"name": "Mini Project Report.pdf",
+												"path": "S2026/COE310/Project/CMP-310-Project/Proj Test OS/Mini Project Report.pdf",
+												"ext": "pdf",
+												"size": "162.8 KB"
+											},
+											{
+												"type": "file",
+												"name": "README.md",
+												"path": "S2026/COE310/Project/CMP-310-Project/Proj Test OS/README.md",
+												"ext": "md",
+												"size": "22.6 KB"
+											}
+										]
+									},
+									{
+										"type": "folder",
+										"name": "Proj Test OS.xcodeproj",
+										"path": "S2026/COE310/Project/CMP-310-Project/Proj Test OS.xcodeproj",
+										"children": [
+											{
+												"type": "file",
+												"name": "project.pbxproj",
+												"path": "S2026/COE310/Project/CMP-310-Project/Proj Test OS.xcodeproj/project.pbxproj",
+												"ext": "pbxproj",
+												"size": "9.5 KB"
+											},
+											{
+												"type": "folder",
+												"name": "project.xcworkspace",
+												"path": "S2026/COE310/Project/CMP-310-Project/Proj Test OS.xcodeproj/project.xcworkspace",
+												"children": [
+													{
+														"type": "file",
+														"name": "contents.xcworkspacedata",
+														"path": "S2026/COE310/Project/CMP-310-Project/Proj Test OS.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+														"ext": "xcworkspacedata",
+														"size": "142 B"
+													}
+												]
+											},
+											{
+												"type": "folder",
+												"name": "xcshareddata",
+												"path": "S2026/COE310/Project/CMP-310-Project/Proj Test OS.xcodeproj/xcshareddata",
+												"children": [
+													{
+														"type": "folder",
+														"name": "xcschemes",
+														"path": "S2026/COE310/Project/CMP-310-Project/Proj Test OS.xcodeproj/xcshareddata/xcschemes",
+														"children": [
+															{
+																"type": "file",
+																"name": "Proj Test OS.xcscheme",
+																"path": "S2026/COE310/Project/CMP-310-Project/Proj Test OS.xcodeproj/xcshareddata/xcschemes/Proj Test OS.xcscheme",
+																"ext": "xcscheme",
+																"size": "3.4 KB"
+															}
+														]
+													}
+												]
+											},
+											{
+												"type": "folder",
+												"name": "xcuserdata",
+												"path": "S2026/COE310/Project/CMP-310-Project/Proj Test OS.xcodeproj/xcuserdata",
+												"children": [
+													{
+														"type": "folder",
+														"name": "wbk.xcuserdatad",
+														"path": "S2026/COE310/Project/CMP-310-Project/Proj Test OS.xcodeproj/xcuserdata/wbk.xcuserdatad",
+														"children": [
+															{
+																"type": "folder",
+																"name": "xcschemes",
+																"path": "S2026/COE310/Project/CMP-310-Project/Proj Test OS.xcodeproj/xcuserdata/wbk.xcuserdatad/xcschemes",
+																"children": [
+																	{
+																		"type": "file",
+																		"name": "xcschememanagement.plist",
+																		"path": "S2026/COE310/Project/CMP-310-Project/Proj Test OS.xcodeproj/xcuserdata/wbk.xcuserdatad/xcschemes/xcschememanagement.plist",
+																		"ext": "plist",
+																		"size": "518 B"
+																	}
+																]
+															}
+														]
+													}
+												]
+											}
+										]
+									}
+								]
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "folder",
+				"name": "COE420",
+				"path": "S2026/COE420",
+				"children": [
+					{
+						"type": "folder",
+						"name": "Labs",
+						"path": "S2026/COE420/Labs",
+						"children": [
+							{
+								"type": "folder",
+								"name": "COE420L1",
+								"path": "S2026/COE420/Labs/COE420L1",
+								"children": [
+									{
+										"type": "file",
+										"name": "Lab1Exercise.java",
+										"path": "S2026/COE420/Labs/COE420L1/Lab1Exercise.java",
+										"ext": "java",
+										"size": "244 B"
+									}
+								]
+							},
+							{
+								"type": "folder",
+								"name": "COE420L5",
+								"path": "S2026/COE420/Labs/COE420L5",
+								"children": [
+									{
+										"type": "file",
+										"name": "lab5-image.png",
+										"path": "S2026/COE420/Labs/COE420L5/lab5-image.png",
+										"ext": "png",
+										"size": "34.6 KB"
+									}
+								]
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "midterm_1",
+						"path": "S2026/COE420/midterm_1",
+						"children": [
+							{
+								"type": "file",
+								"name": "sheet.md",
+								"path": "S2026/COE420/midterm_1/sheet.md",
+								"ext": "md",
+								"size": "9.7 KB"
+							}
+						]
+					},
+					{
+						"type": "folder",
+						"name": "Notes",
+						"path": "S2026/COE420/Notes",
+						"children": [
+							{
+								"type": "file",
+								"name": "Week_3.md",
+								"path": "S2026/COE420/Notes/Week_3.md",
+								"ext": "md",
+								"size": "0 B"
+							}
+						]
+					}
+				]
+			},
+			{
+				"type": "folder",
+				"name": "HIS204",
+				"path": "S2026/HIS204",
+				"children": [
+					{
+						"type": "file",
+						"name": "harriet_notes.md",
+						"path": "S2026/HIS204/harriet_notes.md",
+						"ext": "md",
+						"size": "0 B"
+					},
+					{
+						"type": "folder",
+						"name": "mid1",
+						"path": "S2026/HIS204/mid1",
+						"children": [
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (1).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (1).jpeg",
+								"ext": "jpeg",
+								"size": "137.3 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (10).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (10).jpeg",
+								"ext": "jpeg",
+								"size": "106.5 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (11).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (11).jpeg",
+								"ext": "jpeg",
+								"size": "106.5 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (12).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (12).jpeg",
+								"ext": "jpeg",
+								"size": "92.9 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (13).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (13).jpeg",
+								"ext": "jpeg",
+								"size": "92.2 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (14).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (14).jpeg",
+								"ext": "jpeg",
+								"size": "97.3 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (15).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (15).jpeg",
+								"ext": "jpeg",
+								"size": "105.3 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (16).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (16).jpeg",
+								"ext": "jpeg",
+								"size": "102.8 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (17).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (17).jpeg",
+								"ext": "jpeg",
+								"size": "107.7 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (18).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (18).jpeg",
+								"ext": "jpeg",
+								"size": "112.6 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (19).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (19).jpeg",
+								"ext": "jpeg",
+								"size": "107.5 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (2).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (2).jpeg",
+								"ext": "jpeg",
+								"size": "144.6 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (20).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (20).jpeg",
+								"ext": "jpeg",
+								"size": "106.9 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (21).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (21).jpeg",
+								"ext": "jpeg",
+								"size": "108.6 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (22).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (22).jpeg",
+								"ext": "jpeg",
+								"size": "107.5 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (23).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (23).jpeg",
+								"ext": "jpeg",
+								"size": "102.8 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (24).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (24).jpeg",
+								"ext": "jpeg",
+								"size": "100.4 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (25).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (25).jpeg",
+								"ext": "jpeg",
+								"size": "101.8 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (26).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (26).jpeg",
+								"ext": "jpeg",
+								"size": "105.8 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (27).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (27).jpeg",
+								"ext": "jpeg",
+								"size": "79.1 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (28).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (28).jpeg",
+								"ext": "jpeg",
+								"size": "85.2 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (29).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (29).jpeg",
+								"ext": "jpeg",
+								"size": "82.6 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (3).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (3).jpeg",
+								"ext": "jpeg",
+								"size": "101.1 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (30).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (30).jpeg",
+								"ext": "jpeg",
+								"size": "84.3 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (31).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (31).jpeg",
+								"ext": "jpeg",
+								"size": "89.0 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (32).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (32).jpeg",
+								"ext": "jpeg",
+								"size": "89.9 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (33).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (33).jpeg",
+								"ext": "jpeg",
+								"size": "94.4 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (34).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (34).jpeg",
+								"ext": "jpeg",
+								"size": "95.4 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (35).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (35).jpeg",
+								"ext": "jpeg",
+								"size": "92.5 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (36).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (36).jpeg",
+								"ext": "jpeg",
+								"size": "99.5 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (4).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (4).jpeg",
+								"ext": "jpeg",
+								"size": "103.0 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (5).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (5).jpeg",
+								"ext": "jpeg",
+								"size": "106.1 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (6).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (6).jpeg",
+								"ext": "jpeg",
+								"size": "107.8 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (7).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (7).jpeg",
+								"ext": "jpeg",
+								"size": "98.0 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (8).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (8).jpeg",
+								"ext": "jpeg",
+								"size": "112.0 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM (9).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM (9).jpeg",
+								"ext": "jpeg",
+								"size": "124.6 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.33.44 AM.jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.33.44 AM.jpeg",
+								"ext": "jpeg",
+								"size": "139.9 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.37.08 AM (1).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.37.08 AM (1).jpeg",
+								"ext": "jpeg",
+								"size": "74.4 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.37.08 AM (2).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.37.08 AM (2).jpeg",
+								"ext": "jpeg",
+								"size": "151.0 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.37.08 AM.jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.37.08 AM.jpeg",
+								"ext": "jpeg",
+								"size": "100.0 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.37.09 AM (1).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.37.09 AM (1).jpeg",
+								"ext": "jpeg",
+								"size": "137.9 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.37.09 AM (2).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.37.09 AM (2).jpeg",
+								"ext": "jpeg",
+								"size": "138.4 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.37.09 AM (3).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.37.09 AM (3).jpeg",
+								"ext": "jpeg",
+								"size": "135.0 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.37.09 AM.jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.37.09 AM.jpeg",
+								"ext": "jpeg",
+								"size": "110.9 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.37.10 AM (1).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.37.10 AM (1).jpeg",
+								"ext": "jpeg",
+								"size": "117.3 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.37.10 AM (2).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.37.10 AM (2).jpeg",
+								"ext": "jpeg",
+								"size": "196.4 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.37.10 AM.jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.37.10 AM.jpeg",
+								"ext": "jpeg",
+								"size": "147.5 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.37.11 AM (1).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.37.11 AM (1).jpeg",
+								"ext": "jpeg",
+								"size": "174.3 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.37.11 AM.jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.37.11 AM.jpeg",
+								"ext": "jpeg",
+								"size": "175.5 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.37.12 AM (1).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.37.12 AM (1).jpeg",
+								"ext": "jpeg",
+								"size": "85.7 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.37.12 AM (2).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.37.12 AM (2).jpeg",
+								"ext": "jpeg",
+								"size": "162.5 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.37.12 AM.jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.37.12 AM.jpeg",
+								"ext": "jpeg",
+								"size": "145.0 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.37.13 AM (1).jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.37.13 AM (1).jpeg",
+								"ext": "jpeg",
+								"size": "190.3 KB"
+							},
+							{
+								"type": "file",
+								"name": "WhatsApp Image 2026-02-21 at 5.37.13 AM.jpeg",
+								"path": "S2026/HIS204/mid1/WhatsApp Image 2026-02-21 at 5.37.13 AM.jpeg",
+								"ext": "jpeg",
+								"size": "119.5 KB"
+							}
+						]
+					},
+					{
+						"type": "file",
+						"name": "quiz_1.txt",
+						"path": "S2026/HIS204/quiz_1.txt",
+						"ext": "txt",
+						"size": "153 B"
+					},
+					{
+						"type": "file",
+						"name": "Week_2.txt",
+						"path": "S2026/HIS204/Week_2.txt",
+						"ext": "txt",
+						"size": "0 B"
+					},
+					{
+						"type": "file",
+						"name": "week_4_notes.md",
+						"path": "S2026/HIS204/week_4_notes.md",
+						"ext": "md",
+						"size": "11.4 KB"
+					},
+					{
+						"type": "file",
+						"name": "week_5_notes.md",
+						"path": "S2026/HIS204/week_5_notes.md",
+						"ext": "md",
+						"size": "3.3 KB"
+					},
+					{
+						"type": "file",
+						"name": "week_9.md",
+						"path": "S2026/HIS204/week_9.md",
+						"ext": "md",
+						"size": "96 B"
+					}
+				]
+			}
+		]
+	}
+]

@@ -1,0 +1,23 @@
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+.overlay {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.15);
+  padding: 40px 0;
+}
+form label, form input, form textarea {
+  color: #000;
+}
+.card {
+  transition: transform 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+

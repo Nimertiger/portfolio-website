@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ProfRate | Home</title>
+<link rel="stylesheet" href="css/Styles.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="nav-container">
+    <div class="logo">PROFRATE</div>
+
+    <nav class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="user.html">My profile</a>
+      <a href="find_prof.html">Find Professor</a>
+      <a href="find_dep.html">Find Department</a>
+      <a href="rate_prof.html">Rate Professor</a>
+      <a href="add_prof.html">Add Professor</a>
+    </nav>
+
+    <div class="auth-buttons">
+      <a href="login.html" class="btn-signin">Log In</a>
+      <a href="signup.html" class="btn-signup">Sign Up</a>
+      <a href="moderatorLogin.html" class="btn-mod-signin">Moderator Sign In</a>
+    </div>
+  </div>
+</header>
+
+
+
+<section class="about-us">
+  <div class="about-container">
+    <h2>About Us</h2>
+    <p>
+      ProfRate is a platform built to help students share honest feedback 
+      and discover the best professors across every department. 
+      Our mission is to make academic experiences transparent, 
+      reliable, and community-driven.
+    </p>
+  </div>
+</section>
+
+<section class="hero">
+  <h1>Find <span>what</span> you're looking for.</h1>
+  <div class="options">
+
+    <a href="find_prof.html" class="card">
+      <h3>FIND A</h3>
+      <p>Professor</p>
+    </a>
+
+    <a href="find_dep.html" class="card">
+      <h3>FIND A</h3>
+      <p>DEPARTMENT</p>
+    </a>
+
+    <a href="rate_prof.html" class="card">
+      <h3>RATE A</h3>
+      <p>PROFESSOR</p>
+    </a>
+
+     <a href="add_prof.html" class="card">
+    <h3>ADD A</h3>
+    <p>professor</p>
+  </a>
+
+  </div>
+</section>
+
+
+<section class="top-rated">
+  <h2 style="margin-left: 5%;">Top Rated Professors</h2>
+
+  <div class="professor-list">
+      <div id="top-professors" class="prof-list">
+          <p>Loading...</p>
+      </div>
+  </div>
+</section>
+
+
+<script src="/ProfRate_Project/js/top_professors.js"></script>
+
+
+
+</body>
+
+</html>

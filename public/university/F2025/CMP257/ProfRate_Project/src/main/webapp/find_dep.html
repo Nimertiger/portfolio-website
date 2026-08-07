@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/Styles.css">
+    <title>Document</title>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="nav-container">
+    <div class="logo">PROFRATE</div>
+
+    <nav class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="user.html">My profile</a>
+      <a href="find_prof.html">Find Professor</a>
+      <a href="find_dep.html">Find Department</a>
+      <a href="rate_prof.html">Rate Professor</a>
+      <a href="add_prof.html">Add Professor</a>
+    </nav>
+
+    <div class="auth-buttons">
+      <a href="login.html" class="btn-signin">Log In</a>
+      <a href="signup.html" class="btn-signup">Sign Up</a>
+      <a href="moderatorLogin.html" class="btn-mod-signin">Moderator Sign In</a>
+    </div>
+  </div>
+</header>
+
+
+    <div class="container">
+    <h1>Find Your Department</h1>
+    <form id="departmentForm">
+      <div class="input-group">
+        <label for="departmentSelect">Select Department</label>
+        <select id="departmentSelect" required>
+          <option value="" disabled selected>-- Choose a department --</option>
+          <option>Department of Architecture</option>
+          <option>Department of Economics</option>
+          <option>Department of English</option>
+          <option>Department of International Studies</option>
+          <option>Department of Media Communication</option>
+          <option>Department of Psychology</option>
+          <option>Department of Finance</option>
+          <option>Department of Biology, Chemistry and Environmental Sciences</option>
+          <option>Department of Accounting and Information Systems</option>
+          <option>Department of Management, Strategy and Entrepreneurship</option>
+          <option>Department of Marketing and Supply Chain Management</option>
+          <option>Department of Chemical and Biological Engineering</option>
+          <option>Department of Civil Engineering</option>
+          <option>Department of Electrical Engineering</option>
+          <option>Department of Industrial Engineering</option>
+          <option>Department of Mechanical Engineering</option>
+          <option>Department of Computer Science and Engineering</option>
+          <option>Department of Mathematics and Statistics</option>
+          <option>Department of Physics</option>
+          <option>Department of Art and Design</option>
+          <option>Department of Arabic and Translational Studies</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn">Continue</button>
+
+      <div class="back-link">
+        <a href="index.html">← Back to Home</a>
+      </div>
+    </form>
+  </div>
+
+  <script src="find_dep_script.js"></script>
+</body>
+</html>

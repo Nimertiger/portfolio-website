@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rate a Professor | ProfRate</title>
+    <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="nav-container">
+    <div class="logo">PROFRATE</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="find_prof.html">Find Professor</a>
+      <a href="find_dep.html">Find Department</a>
+      <a href="rate_prof.html" class="active">Rate Professor</a>
+      <a href="add_prof.html">Add Professor</a>
+    </nav>
+    <div class="auth-buttons">
+      <a href="login.html" class="btn-signin">Log In</a>
+      <a href="signup.html" class="btn-signup">Sign Up</a>
+    </div>
+  </div>
+</header>
+
+<section class="rate-prof">
+  <h2>Rate a Professor</h2>
+  <p>Submit ratings and written reviews for a professor.</p>
+
+  <div class="select-prof">
+    <p>I want to rate <input type="text" id="professor-name" placeholder="Professor's name"></p>
+    <button type="button" id="search-prof">Search Professor</button>
+  </div>
+
+  <form id="rateForm">
+    <label>Teaching Clarity (1 = bad, 5 = very clear)</label>
+    <input type="number" id="teaching" min="1" max="5" placeholder="1–5" required> <br>
+
+    <label>Course Difficulty (1 = easy, 5 = very hard)</label>
+    <input type="number" id="difficulty" min="1" max="5" placeholder="1–5" required> <br>
+
+    <label>Material Helpfulness (1 = bad, 5 = excellent)</label>
+    <input type="number" id="resources" min="1" max="5" placeholder="1–5" required> <br>
+
+    <label>Workload Level (1 = very light, 5 = too heavy)</label>
+    <input type="number" id="assignments" min="1" max="5" placeholder="1–5" required> <br>
+
+    <label>Grading (1 = strict, 5 = lenient)</label>
+    <input type="number" id="grading" min="1" max="5" placeholder="1–5" required> <br>
+
+    <label for="review">Written Review:</label>
+    <textarea id="review" placeholder="Your review..." required></textarea> <br>
+
+    <input type="submit" id="submitRating" value="Submit Rating">
+  </form>
+
+  <h3>Submitted Reviews</h3>
+  <div id="reviewsContainer">
+    <p class="placeholder">No reviews yet.</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 ProfRate. All rights reserved.</p>
+</footer>
+
+<script src="rate_prof_script.js"></script>
+</body>
+</html>

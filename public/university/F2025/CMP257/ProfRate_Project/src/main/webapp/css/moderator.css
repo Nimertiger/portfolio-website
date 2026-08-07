@@ -1,0 +1,50 @@
+.moderator-dashboard {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    font-family: Arial, sans-serif;
+}
+
+.moderator-dashboard h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.moderator-dashboard p {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.reviews-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.review-card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.review-text {
+    max-width: 75%;
+}
+
+.delete-btn {
+    background: #e63946;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.delete-btn:hover {
+    background: #c92432;
+}

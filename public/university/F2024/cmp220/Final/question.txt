@@ -1,0 +1,20 @@
+
+An input file contains a list of double values. 
+Write the following functions:
+vector<double> readVector(const char* filename);
+void printStatistics(const vector<double>& v,const char* filename);
+The readVector function should do the following steps: 
+ Open the input file whose name given in filename and make sure it is opened 
+successfully, if not print an error message and exit the program. 
+ Declare a vector of doubles; call it vec. 
+ Read values from the file and save them into the vecotr vec. 
+ Close the input file 
+ Return vec to the caller. 
+Th printStatistics function should do the following steps: 
+ Open an output file whose name given in filename.
+ Declare and initialize variables for average, stdv (for standard deviation) 
+ Calculate average, and stdv and print them to the output file. 
+The standard deviation for a population is given by: 
+Write a C++ program that declare a vector of doubles A, then call readVector function to 
+initialize the read the file content from the file “input.txt” and return it into A. Then call the 
+printStatistics function to save the results in the output file “output.txt”

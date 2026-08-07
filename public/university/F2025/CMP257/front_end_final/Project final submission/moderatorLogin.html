@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moderator Login | ProfRate</title>
+  <link rel="stylesheet" href="Styles.css">
+  <style>
+    .login-container {
+      max-width: 400px;
+      margin: 60px auto;
+      padding: 30px;
+      background: #f9f9f9;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .login-container h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .login-container input {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+
+    .login-container button {
+      padding: 10px 25px;
+      background-color: #4a6cf7;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 10px;
+    }
+
+    .login-container button:hover {
+      background-color: #3b53c1;
+    }
+  </style>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="nav-container">
+    <div class="logo">PROFRATE</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="find_prof.html">Find Professor</a>
+      <a href="find_dep.html">Find Department</a>
+      <a href="rate_prof.html">Rate Professor</a>
+      <a href="add_prof.html">Add Professor</a>
+    </nav>
+  </div>
+</header>
+
+<section class="login-container">
+  <h2>Moderator Login</h2>
+  <form id="modSigninForm">
+    <input type="email" id="mod-email" placeholder="Email" required><br>
+    <input type="password" id="mod-password" placeholder="Password" required><br>
+    <button type="submit">Log In</button>
+  </form>
+</section>
+
+<script src="moderator_signin.js"></script>
+</body>
+</html>

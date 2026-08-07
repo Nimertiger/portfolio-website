@@ -1,0 +1,624 @@
+import type { Theme } from '🍎/state/preferences.svelte.ts';
+
+export type Wallpaper = {
+	name: string;
+	type: 'standalone' | 'automatic' | 'dynamic';
+
+	thumbnail: string;
+
+	image?: string;
+
+	/** CSS background-position value, for images whose focal point isn't centered */
+	background_position?: string;
+
+	/** Timestamps definition in terms of when a new wallpaper should take effect */
+	timestamps?: {
+		wallpaper?: Record<number, string>;
+		theme?: Record<number, Theme['scheme']>;
+	};
+};
+
+const optimized_wallpapers = import.meta.glob('../../assets/wallpapers/*.{webp,jpg}', {
+	eager: true,
+	query: { w: 3000, quality: 98, format: 'webp' },
+}) as Record<string, any>;
+
+const wallpaperThumbnails = import.meta.glob('../../assets/wallpapers/*.{webp,jpg}', {
+	eager: true,
+	query: { w: 800, format: 'webp' },
+}) as Record<string, any>;
+
+const create_wallpapers_config = <TConfig = string>(
+	wallpaper_config: Record<keyof TConfig, Wallpaper>,
+): Record<keyof TConfig, Wallpaper> => {
+	const optimized_wallpapers_arr = Object.entries(optimized_wallpapers);
+	const thumbnails_arr = Object.entries(wallpaperThumbnails);
+
+	// Some wallpaper source images referenced in this config aren't present in
+	// this checkout (missing assets, not tracked via git-lfs). Skip any entry
+	// whose files can't be found instead of crashing the whole app.
+	const missing_wallpaper_names: (keyof TConfig)[] = [];
+
+	for (const [wallpaperName, config] of Object.entries(wallpaper_config)) {
+		const wallpaper = wallpaper_config[wallpaperName as keyof TConfig];
+		const thumbnail = config.thumbnail;
+
+		const thumbnailMatch = thumbnails_arr.find(([path]) => path.includes(thumbnail));
+		const imageMatch = optimized_wallpapers_arr.find(([path]) => path.includes(thumbnail));
+
+		if (!thumbnailMatch || !imageMatch) {
+			missing_wallpaper_names.push(wallpaperName as keyof TConfig);
+			continue;
+		}
+
+		wallpaper.thumbnail = (thumbnailMatch[1] as any).default;
+		wallpaper.image = (imageMatch[1] as any).default;
+
+		if (wallpaper.type !== 'standalone') {
+			let missing_timestamp = false;
+
+			for (const [time, imgName] of Object.entries(config.timestamps.wallpaper)) {
+				const timestampMatch = optimized_wallpapers_arr.find(([path]) => path.includes(imgName));
+
+				if (!timestampMatch) {
+					missing_timestamp = true;
+					break;
+				}
+
+				wallpaper.timestamps.wallpaper[time] = (timestampMatch[1] as any).default;
+			}
+
+			if (missing_timestamp) {
+				missing_wallpaper_names.push(wallpaperName as keyof TConfig);
+			}
+		}
+	}
+
+	for (const name of missing_wallpaper_names) {
+		delete wallpaper_config[name as keyof TConfig];
+	}
+
+	return wallpaper_config;
+};
+
+export const wallpapers_config = create_wallpapers_config({
+	ventura: {
+		name: 'Ventura',
+		type: 'dynamic',
+
+		thumbnail: 'ventura-2',
+		timestamps: {
+			wallpaper: {
+				7: 'ventura-5',
+				9: 'ventura-2',
+				12: 'ventura-3',
+				17: 'ventura-4',
+				18: 'ventura-5',
+				19: 'ventura-1',
+			},
+			theme: {
+				7: 'light',
+				19: 'dark',
+			},
+		},
+	},
+
+	monterey: {
+		name: 'Monterey',
+		type: 'dynamic',
+		thumbnail: 'monterey-2',
+		timestamps: {
+			wallpaper: {
+				7: 'monterey-2',
+				9: 'monterey-3',
+				11: 'monterey-4',
+				13: 'monterey-5',
+				15: 'monterey-6',
+				16: 'monterey-7',
+				17: 'monterey-8',
+				18: 'monterey-1',
+			},
+			theme: {
+				7: 'light',
+				18: 'dark',
+			},
+		},
+	},
+
+	'big-sur-graphic': {
+		name: 'Big Sur Graphic',
+		type: 'dynamic',
+		thumbnail: 'big-sur-graphic-2',
+		timestamps: {
+			wallpaper: {
+				7: 'big-sur-graphic-2',
+				18: 'big-sur-graphic-1',
+			},
+			theme: {
+				7: 'light',
+				18: 'dark',
+			},
+		},
+	},
+
+	'big-sur': {
+		name: 'Big sur',
+		type: 'dynamic',
+		thumbnail: 'big-sur-4',
+		timestamps: {
+			wallpaper: {
+				7: 'big-sur-2',
+				9: 'big-sur-3',
+				11: 'big-sur-4',
+				13: 'big-sur-5',
+				15: 'big-sur-6',
+				16: 'big-sur-7',
+				17: 'big-sur-8',
+				18: 'big-sur-1',
+			},
+			theme: {
+				7: 'light',
+				18: 'dark',
+			},
+		},
+	},
+
+	catalina: {
+		name: 'Catalina',
+		type: 'dynamic',
+		thumbnail: 'catalina-3',
+		timestamps: {
+			wallpaper: {
+				7: 'catalina-2',
+				9: 'catalina-3',
+				11: 'catalina-4',
+				13: 'catalina-5',
+				15: 'catalina-6',
+				16: 'catalina-7',
+				17: 'catalina-8',
+				18: 'catalina-1',
+			},
+			theme: {
+				9: 'light',
+				17: 'dark',
+			},
+		},
+	},
+
+	mojave: {
+		name: 'Mojave',
+		type: 'dynamic',
+		thumbnail: 'mojave-2',
+		timestamps: {
+			wallpaper: {
+				7: 'mojave-2',
+				18: 'mojave-1',
+			},
+			theme: {
+				7: 'light',
+				18: 'dark',
+			},
+		},
+	},
+
+	desert: {
+		name: 'The Desert',
+		type: 'dynamic',
+		thumbnail: 'desert-5',
+		timestamps: {
+			wallpaper: {
+				7: 'desert-2',
+				9: 'desert-3',
+				11: 'desert-4',
+				13: 'desert-5',
+				15: 'desert-6',
+				16: 'desert-7',
+				17: 'desert-8',
+				18: 'desert-1',
+			},
+			theme: {
+				7: 'light',
+				18: 'dark',
+			},
+		},
+	},
+
+	dome: {
+		name: 'Dome',
+		type: 'dynamic',
+		thumbnail: 'dome-2',
+		timestamps: {
+			wallpaper: {
+				7: 'dome-2',
+				18: 'dome-1',
+			},
+			theme: {
+				7: 'light',
+				18: 'dark',
+			},
+		},
+	},
+
+	peak: {
+		name: 'Peak',
+		type: 'dynamic',
+		thumbnail: 'peak-2',
+		timestamps: {
+			wallpaper: {
+				7: 'peak-2',
+				18: 'peak-1',
+			},
+			theme: {
+				7: 'light',
+				18: 'dark',
+			},
+		},
+	},
+
+	iridescence: {
+		name: 'Iridescence',
+		type: 'dynamic',
+		thumbnail: 'iridescence-2',
+		timestamps: {
+			wallpaper: {
+				7: 'iridescence-2',
+				18: 'iridescence-1',
+			},
+			theme: {
+				7: 'light',
+				18: 'dark',
+			},
+		},
+	},
+
+	lake: {
+		name: 'Lake',
+		type: 'dynamic',
+		thumbnail: 'lake-4',
+		timestamps: {
+			wallpaper: {
+				7: 'lake-2',
+				9: 'lake-3',
+				11: 'lake-4',
+				13: 'lake-5',
+				15: 'lake-6',
+				16: 'lake-7',
+				17: 'lake-8',
+				18: 'lake-1',
+			},
+			theme: {
+				7: 'light',
+				18: 'dark',
+			},
+		},
+	},
+
+	'solar-grad': {
+		name: 'Solar Grad',
+		type: 'dynamic',
+		thumbnail: 'solar-grad-11',
+		timestamps: {
+			wallpaper: {
+				6: 'solar-grad-2',
+				7: 'solar-grad-3',
+				8: 'solar-grad-4',
+				9: 'solar-grad-5',
+				10: 'solar-grad-6',
+				11: 'solar-grad-7',
+				12: 'solar-grad-8',
+				13: 'solar-grad-9',
+				14: 'solar-grad-10',
+				15: 'solar-grad-11',
+				16: 'solar-grad-12',
+				17: 'solar-grad-13',
+				18: 'solar-grad-14',
+				19: 'solar-grad-5',
+				20: 'solar-grad-6',
+			},
+			theme: {
+				6: 'light',
+				20: 'dark',
+			},
+		},
+	},
+
+	'kryptonian-demise': {
+		name: 'Kryptonian Demise',
+		type: 'standalone',
+		thumbnail: '38',
+	},
+
+	'nahargarh-sunset': {
+		name: 'Nahargarh Sunset',
+		type: 'standalone',
+		thumbnail: '39',
+	},
+
+	'somber-forest': {
+		name: 'Somber Forest',
+		type: 'standalone',
+		thumbnail: '40',
+	},
+
+	'blade-runner-2149': {
+		name: 'Blade Runner 2149',
+		type: 'standalone',
+		thumbnail: '41',
+	},
+
+	'lone-dune-wolf': {
+		name: 'Lone Dune Wolf',
+		type: 'standalone',
+		thumbnail: '42',
+	},
+
+	'childhood-innocence': {
+		name: 'Childhood Innocence',
+		type: 'standalone',
+		thumbnail: '43',
+	},
+
+	'fox-in-somber-forest': {
+		name: 'Fox in Somber Forest',
+		type: 'standalone',
+		thumbnail: '44',
+	},
+
+	'blood-diamond': {
+		name: 'Blood Diamond',
+		type: 'standalone',
+		thumbnail: '45',
+	},
+
+	'black-bird-in-a-city': {
+		name: 'Black Bird in a City',
+		type: 'standalone',
+		thumbnail: '46',
+	},
+
+	'sunrise-of-dreams': {
+		name: 'Sunrise of Dreams',
+		type: 'standalone',
+		thumbnail: '47',
+	},
+
+	'how-do-we-get-down': {
+		name: 'How do we get down?',
+		type: 'standalone',
+		thumbnail: '48',
+	},
+
+	'cozy-night-with-cat': {
+		name: 'Cozy Night with Cat',
+		type: 'standalone',
+		thumbnail: '49',
+	},
+
+	'age-of-titans': {
+		name: 'Age of Titans',
+		type: 'standalone',
+		thumbnail: '50',
+	},
+
+	dune: {
+		name: 'Dune',
+		type: 'standalone',
+		thumbnail: '51',
+	},
+
+	'vibrant-night': {
+		name: 'Vibrant Night',
+		type: 'standalone',
+		thumbnail: '52',
+	},
+
+	'cabin-in-woods': {
+		name: 'Cabin in the Woods',
+		type: 'standalone',
+		thumbnail: '53',
+	},
+
+	'asgardian-sunrise': {
+		name: 'Asgardian Sunrise',
+		type: 'standalone',
+		thumbnail: '54',
+	},
+
+	'asura-lok': {
+		name: 'Asura Lok',
+		type: 'standalone',
+		thumbnail: '55',
+	},
+
+	'my-neighbour-totoro': {
+		name: 'My Neighbour Totoro',
+		type: 'standalone',
+		thumbnail: '56',
+	},
+
+	tron: {
+		name: 'Tron',
+		type: 'standalone',
+		thumbnail: '57',
+	},
+	leopard: {
+		name: 'Leopard',
+		type: 'standalone',
+		thumbnail: '58',
+	},
+	'retro-90s': {
+		name: 'Retro 90s',
+		type: 'standalone',
+		thumbnail: '59',
+	},
+	'lost-lands': {
+		name: 'Lost Lands',
+		type: 'standalone',
+		thumbnail: '60',
+	},
+	'flower-field': {
+		name: 'Flower Field',
+		type: 'standalone',
+		thumbnail: '61',
+	},
+	'cherry-blossoms': {
+		name: 'Cherry Blossoms',
+		type: 'standalone',
+		thumbnail: '62',
+	},
+	'indian-gardens': {
+		name: 'Indian Gardens',
+		type: 'standalone',
+		thumbnail: '63',
+	},
+	'along-the-ganges': {
+		name: 'Along the Ganges',
+		type: 'standalone',
+		thumbnail: '64',
+	},
+
+	'george-bakos': {
+		name: 'George Bakos',
+		type: 'standalone',
+		thumbnail: 'george-bakos-LPUuNy1a6Ps-unsplash',
+	},
+
+	'nyc-2': {
+		name: 'NYC',
+		type: 'standalone',
+		thumbnail: 'nyc-2',
+	},
+
+	hercules: {
+		name: 'Hercules',
+		type: 'standalone',
+		thumbnail: 'hercules',
+	},
+
+	groundswell: {
+		name: 'Groundswell',
+		type: 'standalone',
+		thumbnail: 'groundswell',
+	},
+
+	'moore-cornish-coast': {
+		name: 'Coastal Scene — H. Moore',
+		type: 'standalone',
+		thumbnail: 'moore-cornish-coast',
+		background_position: 'center 60%',
+	},
+
+	'aivazovsky-the-black-sea': {
+		name: 'The Black Sea — Aivazovsky',
+		type: 'standalone',
+		thumbnail: 'aivazovsky-the-black-sea',
+		background_position: 'center 55%',
+	},
+
+	'turner-fishermen-at-sea': {
+		name: 'Fishermen at Sea — Turner',
+		type: 'standalone',
+		thumbnail: 'turner-fishermen-at-sea',
+		background_position: 'center 68%',
+	},
+
+	'constable-salisbury-cathedral': {
+		name: 'Salisbury Cathedral — Constable',
+		type: 'standalone',
+		thumbnail: 'constable-salisbury-cathedral',
+		background_position: 'center 78%',
+	},
+
+	'thaulow-water-mill': {
+		name: 'Water Mill — Thaulow',
+		type: 'standalone',
+		thumbnail: 'thaulow-water-mill',
+		background_position: 'center 20%',
+	},
+
+	'friedrich-the-solitary-tree': {
+		name: 'The Solitary Tree — Friedrich',
+		type: 'standalone',
+		thumbnail: 'friedrich-the-solitary-tree',
+	},
+
+	'courbet-the-wave': {
+		name: 'The Wave — Courbet',
+		type: 'standalone',
+		thumbnail: 'courbet-the-wave',
+	},
+
+	'friedrich-woman-at-the-window': {
+		name: 'Woman at the Window — Friedrich',
+		type: 'standalone',
+		thumbnail: 'friedrich-woman-at-the-window',
+	},
+
+	'menzel-flute-concert-sanssouci': {
+		name: 'The Flute Concert — Menzel',
+		type: 'standalone',
+		thumbnail: 'menzel-flute-concert-sanssouci',
+	},
+
+	'millet-the-angelus': {
+		name: 'The Angelus — Millet',
+		type: 'standalone',
+		thumbnail: 'millet-the-angelus',
+	},
+
+	'bocklin-self-portrait-with-death': {
+		name: 'Self-Portrait with Death — Böcklin',
+		type: 'standalone',
+		thumbnail: 'bocklin-self-portrait-with-death',
+	},
+
+	'bocklin-spring-evening': {
+		name: 'Spring Evening — Böcklin',
+		type: 'standalone',
+		thumbnail: 'bocklin-spring-evening',
+	},
+
+	'aivazovsky-caravan-in-the-oasis': {
+		name: 'Caravan in the Oasis, Egypt — Aivazovsky',
+		type: 'standalone',
+		thumbnail: 'aivazovsky-caravan-in-the-oasis',
+		background_position: 'center bottom',
+	},
+
+	'aivazovsky-tempest-by-sounion': {
+		name: 'Tempest by Sounion — Aivazovsky',
+		type: 'standalone',
+		thumbnail: 'aivazovsky-tempest-by-sounion',
+		background_position: 'center bottom',
+	},
+
+	'aivazovsky-sea-view': {
+		name: 'Sea View — Aivazovsky',
+		type: 'standalone',
+		thumbnail: 'aivazovsky-sea-view',
+		background_position: 'center bottom',
+	},
+
+	'aivazovsky-lone-sailboat-sunset': {
+		name: 'Sunset, a Lone Sailboat — Aivazovsky',
+		type: 'standalone',
+		thumbnail: 'aivazovsky-lone-sailboat-sunset',
+		background_position: 'center bottom',
+	},
+
+	'aivazovsky-sunset-in-feodosia': {
+		name: 'Sunset in Feodosia — Aivazovsky',
+		type: 'standalone',
+		thumbnail: 'aivazovsky-sunset-in-feodosia',
+		background_position: 'center bottom',
+	},
+
+	'aivazovsky-the-ninth-wave': {
+		name: 'The Ninth Wave — Aivazovsky',
+		type: 'standalone',
+		thumbnail: 'aivazovsky-the-ninth-wave',
+		background_position: 'center 75%',
+	},
+});
+
+export type WallpaperID = keyof typeof wallpapers_config;

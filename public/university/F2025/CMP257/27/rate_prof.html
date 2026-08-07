@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rate a Prof| ProfRate</title>
+    <link rel="stylesheet" href="Styles.css">
+
+
+</head>
+
+
+<body>
+    <header class="navbar">
+    <div class="nav-container">
+    <div class="logo">PROFRATE</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="find_prof.html">Find Professor</a>
+      <a href="find_dep.html">Find Department</a>
+      <a href="rate_prof.html" class="active">Rate Professor</a>
+      <a href="add_prof.html">Add Professor</a>
+    </nav>
+    <div class="auth-buttons">
+      <a href="login.html" class="btn-signin">Log In</a>
+      <a href="signup.html" class="btn-signup">Sign Up</a>
+    </div>
+  </div>
+</header>
+
+
+<section class="rate-prof">
+  <h2>Rate a Professor</h2>
+  <p>Submit your rating for a Professor below:</p>
+
+    <div class="select-prof">
+    <p>I want to rate <input type="text" id="professor-name" name="professor_name" placeholder="Professor's name" required></p>
+    <button type="button" id="search-prof">Search Professor</button>
+  </div>
+
+  <form class="rate-form" action="#" method="post" onsubmit="handleFormSubmit(event)">
+
+
+    <label for="course-code">Course Code:</label>
+    <input type="text" id="course-code" name="course_code" placeholder="e.g. CMP 120" pattern="[A-Za-z]{3} [0-9]{3}" title="Enter like: CMP 120" required>
+
+
+    <label for="quality-teaching">Rate Quality of Teaching (1–10):</label>
+    <input type="number" id="quality-teaching" name="quality_teaching" placeholder="1–10" min="1" max="10" required>
+
+
+    <label for="difficulty">Course Difficulty (1–10):</label>
+    <input type="number" id="difficulty" name="difficulty_course" placeholder="1–10" min="1" max="10" required>
+
+
+    <label for="class-activity">Class Activities (1–10):</label>
+    <input type="number" id="class-activity" name="class_activity" placeholder="1–10" min="1" max="10" required>
+
+
+    <label for="review">Professor Review:</label>
+    <input type="text" id="review" name="review" placeholder="I think..." required>
+
+
+    <input type="submit" value="Submit Rating">
+  </form>
+</section>
+<footer>
+  <p>© 2025 ProfRate. All rights reserved.</p>
+</footer>
+
+<script src="rate_prof_script.js"></script>
+
+
+</body>
+
+
+</html>

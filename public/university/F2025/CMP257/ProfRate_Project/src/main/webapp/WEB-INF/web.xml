@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+         https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         version="5.0">
+
+    <!-- TestDB Servlet -->
+    <servlet>
+        <servlet-name>TestDB</servlet-name>
+        <servlet-class>com.profrate.TestDBServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>TestDB</servlet-name>
+        <url-pattern>/testdb</url-pattern>
+    </servlet-mapping>
+
+    <!-- Login Servlet -->
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>com.profrate.servlet.LoginServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+
+    <!-- Register Servlet -->
+    <servlet>
+        <servlet-name>RegisterServlet</servlet-name>
+        <servlet-class>com.profrate.servlet.RegisterServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RegisterServlet</servlet-name>
+        <url-pattern>/register</url-pattern>
+    </servlet-mapping>
+
+    <!-- Course List Servlet -->
+    <servlet>
+        <servlet-name>CourseListServlet</servlet-name>
+        <servlet-class>com.profrate.servlet.CourseListServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>CourseListServlet</servlet-name>
+        <url-pattern>/courses</url-pattern>
+    </servlet-mapping>
+
+    <!-- Course Details Servlet -->
+    <servlet>
+        <servlet-name>CourseDetailsServlet</servlet-name>
+        <servlet-class>com.profrate.servlet.CourseDetailsServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>CourseDetailsServlet</servlet-name>
+        <url-pattern>/course-details</url-pattern>
+    </servlet-mapping>
+
+    <!-- Add Review Servlet -->
+    <servlet>
+        <servlet-name>AddReviewServlet</servlet-name>
+        <servlet-class>com.profrate.servlet.AddReviewServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddReviewServlet</servlet-name>
+        <url-pattern>/add-review</url-pattern>
+    </servlet-mapping>
+
+    <!-- Professor Servlet -->
+    <servlet>
+        <servlet-name>ProfessorServlet</servlet-name>
+        <servlet-class>com.profrate.servlet.ProfessorServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ProfessorServlet</servlet-name>
+		<url-pattern>/professors</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+    <servlet-name>SearchProfForRatingServlet</servlet-name>
+    <servlet-class>com.profrate.servlet.SearchProfForRatingServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>SearchProfForRatingServlet</servlet-name>
+    <url-pattern>/searchProfForRating</url-pattern>
+</servlet-mapping>
+    
+    
+    <!-- Search Professor (Find a Professor page) -->
+<servlet>
+    <servlet-name>SearchProfessorServlet</servlet-name>
+    <servlet-class>com.profrate.servlet.SearchProfessorServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>SearchProfessorServlet</servlet-name>
+    <url-pattern>/searchProfessor</url-pattern>
+</servlet-mapping>
+    
+    <servlet>
+    <servlet-name>SearchTopProfessorsServlet</servlet-name>
+    <servlet-class>com.profrate.servlet.SearchTopProfessorsServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>SearchTopProfessorsServlet</servlet-name>
+    <url-pattern>/topProfessors</url-pattern>
+</servlet-mapping>
+    
+<servlet>
+    <servlet-name>ModeratorLoginServlet</servlet-name>
+    <servlet-class>com.profrate.servlet.ModeratorLoginServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>ModeratorLoginServlet</servlet-name>
+    <url-pattern>/moderator-login</url-pattern>
+</servlet-mapping>
+
+</web-app>

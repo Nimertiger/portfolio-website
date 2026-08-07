@@ -1,0 +1,48 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  font-family: Arial, sans-serif;
+}
+.overlay {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.25);
+}
+.dark-card {
+  background: rgba(10, 12, 16, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.input-dark {
+  background-color: #0f1320;
+  color: #f1f5f9;
+  border-color: #2a3244;
+}
+.input-dark:focus {
+  background-color: #0f1320;
+  color: #f1f5f9;
+  border-color: #6366f1;
+  box-shadow: none;
+}
+.color-field {
+  background: transparent;
+  border: none;
+  padding: 0.2rem;
+  height: 2.5rem;
+  width: 3rem;
+}
+.card {
+  transition: transform 0.2s ease;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(15, 19, 32, 0.85);
+  color: #e5e7eb;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card .btn {
+  font-size: 0.9rem;
+}
+

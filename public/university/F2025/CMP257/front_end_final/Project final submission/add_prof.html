@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Professor | ProfRate</title>
+  <link rel="stylesheet" href="Styles.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="nav-container">
+    <div class="logo">PROFRATE</div>
+
+    <nav class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="find_prof.html">Find Professor</a>
+      <a href="find_dep.html">Find Department</a>
+      <a href="rate_prof.html">Rate Professor</a>
+      <a href="add_prof.html">Add Professor</a>
+    </nav>
+
+    <div class="auth-buttons">
+      <a href="login.html" class="btn-signin">Log In</a>
+      <a href="signup.html" class="btn-signup">Sign Up</a>
+    </div>
+  </div>
+</header>
+
+  <section class="add-prof">
+    <h2>Add a New Professor</h2>
+    <p>Use the form below to add a new professor to the ProfRate database.</p>
+
+    <form class="add-prof-form">
+      <label for="profName">Professor Name</label>
+      <input type="text" id="profName" name="profName" placeholder="Enter full name" required>
+
+      <label for="department">Department</label>
+      <input type="text" id="department" name="department" placeholder="e.g. Computer Science" required>
+
+      <label for="university">University</label>
+      <input type="text" id="university" name="university" placeholder="Enter university name" required>
+
+      <label for="email">Email (optional)</label>
+      <input type="email" id="email" name="email" placeholder="Enter email if available">
+
+      <button type="submit">Submit Professor</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 ProfRate. All rights reserved.</p>
+  </footer>
+
+  <script src="add_prof_script.js"></script>
+</body>
+</html>

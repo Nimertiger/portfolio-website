@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Dashboard | ProfRate</title>
+<link rel="stylesheet" href="css/Styles.css">
+</head>
+<body>
+
+
+<header class="navbar">
+  <div class="nav-container">
+    <div class="logo">PROFRATE</div>
+
+    <nav class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="user.html">My profile</a>
+      <a href="find_prof.html">Find Professor</a>
+      <a href="find_dep.html">Find Department</a>
+      <a href="rate_prof.html">Rate Professor</a>
+      <a href="add_prof.html">Add Professor</a>
+    </nav>
+
+    <div class="auth-buttons">
+      <a href="login.html" class="btn-signin">Log In</a>
+      <a href="signup.html" class="btn-signup">Sign Up</a>
+      <a href="moderatorLogin.html" class="btn-mod-signin">Moderator Sign In</a>
+    </div>
+  </div>
+</header>
+
+
+
+<main class="user-container">
+
+  <section class="profile-section">
+    <h2>Your Profile</h2>
+
+    <div class="profile-card">
+      <p><strong>Username:</strong> <span id="username">-</span></p>
+      <p><strong>Email:</strong> <span id="email">-</span></p>
+      <p><strong>Major:</strong> <span id="major">-</span></p>
+      <p><strong>Year of Study:</strong> <span id="year">-</span></p>
+    </div>
+
+  <h3>Edit Profile</h3>
+
+<form id="editForm" class="edit-form">
+
+    <div class="form-group">
+        <label for="editUsername">Username</label>
+        <input type="text" id="editUsername" placeholder="Enter username">
+    </div>
+
+    <div class="form-group">
+        <label for="editEmail">Email</label>
+        <input type="email" id="editEmail" placeholder="Enter email">
+    </div>
+
+    <div class="form-group">
+        <label for="editMajor">Major</label>
+        <input type="text" id="editMajor" placeholder="Enter major">
+    </div>
+
+    <div class="form-group">
+        <label for="editYear">Year of Study</label>
+        <input type="text" id="editYear" placeholder="Enter year">
+    </div>
+
+    <div class="form-group">
+        <label for="editPassword">Change Password</label>
+        <input type="password" id="editPassword" placeholder="New password">
+    </div>
+
+    <button class="btn-save" type="submit">Save Changes</button>
+</form>
+  
+  </section>
+
+  <section class="reviews-section">
+    <h3>Your Submitted Reviews</h3>
+    <div id="userReviews" class="reviews-list">
+      <p class="placeholder">No reviews yet.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2025 ProfRate. All rights reserved.</p>
+</footer>
+
+<script src="user.js"></script>
+</body>
+</html>

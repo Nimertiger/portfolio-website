@@ -72,10 +72,15 @@ body[data-theme='light'] {
 	--system-cursor-unavailable: url('/cursors/unavailable.svg');
 	--system-cursor-move: url('/cursors/move.svg');
 	--system-cursor-alt-select: url('/cursors/alt-select.svg');
-	--system-cursor-vertical-resize: url('/cursors/vertical-resize.svg');
-	--system-cursor-horizontal-resize: url('/cursors/horizontal-resize.svg');
-	--system-cursor-diagonal-resize-1: url('/cursors/diagonal-resize-1.svg');
-	--system-cursor-diagonal-resize-2: url('/cursors/diagonal-resize-2.svg');
+	/* Explicit 16 16 hotspot: these are 32x32 images with the resize glyph
+	   centered, but a url() cursor with no hotspot defaults to its top-left
+	   corner, so without this the visible arrows render ~16px down-right of
+	   the actual pointer — enough to land on the traffic lights while the
+	   real hit-test point is still over the (correctly placed) resize handle. */
+	--system-cursor-vertical-resize: url('/cursors/vertical-resize.svg') 16 16;
+	--system-cursor-horizontal-resize: url('/cursors/horizontal-resize.svg') 16 16;
+	--system-cursor-diagonal-resize-1: url('/cursors/diagonal-resize-1.svg') 16 16;
+	--system-cursor-diagonal-resize-2: url('/cursors/diagonal-resize-2.svg') 16 16;
 	--system-cursor-pirate: url('/cursors/pirate.svg');
 
 	/* // the following two cursors are animated, but will be rendered as a static

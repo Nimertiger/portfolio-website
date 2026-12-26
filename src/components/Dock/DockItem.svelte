@@ -31,6 +31,7 @@
 	import { apps_config } from '🍎/configs/apps/apps-config.ts';
 	import { apps, type AppID } from '🍎/state/apps.svelte.ts';
 	import { preferences } from '🍎/state/preferences.svelte.ts';
+	import { trash } from '🍎/state/trash.svelte.ts';
 
 	const {
 		mouse_x,
@@ -123,6 +124,48 @@
 		cancelAnimationFrame(raf);
 	});
 
+	const trash_icon_src = $derived(
+		trash.is_full
+			? preferences.theme.scheme === 'dark'
+				? '/app-icons/bin-full-darkmode/Bin_Full_yrypldfXBR_icns-3aa31b35a7_256x256x32.png'
+				: '/app-icons/bin-full-lightmode/Bin_Full_KtswXfzQ5b_icns-84dec9d369_256x256x32.png'
+			: preferences.theme.scheme === 'dark'
+				? '/app-icons/bin-empty-darkmode/Empty_Bin_lVRgezRq9O_icns-9852c609a9_256x256x32.png'
+				: '/app-icons/bin-empty-lightmode/Bin_Empty_FL3A3BWzVE_icns-7500fa1e26_256x256x32.png',
+	);
+
+	// Bounce the trash icon the same way an app does when it opens, as feedback
+	// for the empty <-> full transition (the image itself swaps instantly; this
+	// bounce is what sells it as a "transition" rather than just an icon flip).
+	// Skips the first run so it doesn't bounce on mount for whatever the
+	// starting state happens to be — only on an actual change afterwards.
+	let has_mounted_trash_effect = false;
+	$effect(() => {
+		trash.is_full;
+
+		if (app_id === 'trash') {
+			if (has_mounted_trash_effect) untrack(bounceEffect);
+			has_mounted_trash_effect = true;
+		}
+	});
+	const launchpad_icon_src = $derived(
+		preferences.theme.scheme === 'dark'
+			? '/app-icons/launchpad-dark/Launchpad-4201d67e55_256x256x32.png'
+			: '/app-icons/launchpad-tahoe/256.webp',
+	);
+	const static_icon_overrides: Partial<Record<AppID, string>> = {
+		vscode: '/app-icons/vscode-dark/VS_Code_2.0_HU2Yb9vSDQ_icns-819250e9aa_256x256x32.png',
+		appstore: '/app-icons/appstore-dark/App_Store_rrMstF1PhZ-d508cd312b_256x256x32.png',
+	};
+
+	const icon_src = $derived(
+		app_id === 'trash'
+			? trash_icon_src
+			: app_id === 'launchpad-tahoe'
+				? launchpad_icon_src
+				: (static_icon_overrides[app_id] ?? `/app-icons/${app_id}/256.webp`),
+	);
+
 	const is_app_store = $derived(app_id === 'appstore');
 	const show_pwa_badge = $derived(is_app_store && needs_update);
 
@@ -146,7 +189,7 @@
 	<span style:transform="translate(0, {$appOpenIconBounceTransform}px)">
 		<img
 			bind:this={image_el}
-			src="/app-icons/{app_id}/256.webp"
+			src={icon_src}
 			alt="{title} app"
 			style:width="{$width_px / 16}rem"
 			draggable="false"

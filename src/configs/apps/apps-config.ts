@@ -152,6 +152,13 @@ const myBooks = create_app_config({
 	width: 700,
 });
 
+const trash = create_app_config({
+	title: 'Trash',
+
+	should_open_window: false,
+	dock_breaks_before: true,
+});
+
 export const apps_config = {
 	finder,
 	'launchpad-tahoe': launchpad,
@@ -176,4 +183,6 @@ export const apps_config = {
 
 	about,
 	'view-source': viewSource,
+
+	trash,
 };

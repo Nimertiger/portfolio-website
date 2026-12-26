@@ -1,12 +1,22 @@
 <script lang="ts">
 	import { preferences } from '🍎/state/preferences.svelte.ts';
+	import { trash } from '🍎/state/trash.svelte.ts';
 
 	const { menu }: { menu: any } = $props();
+
+	// Only a couple of menu item IDs carry real behavior across this otherwise
+	// decorative, generic menu renderer (every other item here is a visual stub).
+	function handle_click(key: string) {
+		if (key === 'move-to-trash') trash.is_full = true;
+		if (key === 'empty-trash') trash.is_full = false;
+	}
 </script>
 
 <section class="container" class:dark={preferences.theme.scheme === 'dark'}>
-	{#each Object.entries(menu) as Array<[any, any]> as [_, val]}
-		<button class="menu-item" disabled={val.disabled}>{val.title}</button>
+	{#each Object.entries(menu) as Array<[any, any]> as [key, val]}
+		<button class="menu-item" disabled={val.disabled} onclick={() => handle_click(key)}>
+			{val.title}
+		</button>
 		{#if val.breakAfter}
 			<div class="divider"></div>
 		{/if}

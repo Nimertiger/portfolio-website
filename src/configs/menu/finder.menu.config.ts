@@ -105,7 +105,6 @@ export const finder_menu_config = create_menu_config({
 
 			'move-to-trash': {
 				title: 'Move to Trash',
-				disabled: true,
 			},
 			eject: {
 				title: 'Eject',

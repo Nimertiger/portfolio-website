@@ -6,6 +6,7 @@
 	import { apps } from '🍎/state/apps.svelte';
 	import { system_needs_update } from '🍎/state/system.svelte';
 	import { is_dock_hidden } from '🍎/state/dock.svelte';
+	import { preferences } from '🍎/state/preferences.svelte';
 	import DockItem from './DockItem.svelte';
 	import { untrack } from 'svelte';
 
@@ -16,6 +17,53 @@
 	let mouseY = $state(0);
 
 	let dockContainerEl = $state<HTMLElement>();
+
+	const debug_dock =
+		typeof location !== 'undefined' && new URLSearchParams(location.search).has('debug_dock');
+	let debug_pointer_count = $state(0);
+	let debug_finder_width = $state<number | null>(null);
+	let debug_last_pointer_type = $state('—');
+
+	// Pointer Events unify mouse, touch and pen under one API: the magnify
+	// effect is driven by the pointer's position while it's down/hovering,
+	// regardless of input type. `touch-action: none` (below) stops the browser's
+	// own scroll/zoom gestures, so no preventDefault() juggling is needed here.
+	function on_pointer_move(event: PointerEvent) {
+		dock_mouse_x = event.clientX;
+		// Keeps the fullscreen auto-hide check (below) correct for touch too — it
+		// compares mouseY against the screen bottom, but mouseY is otherwise only
+		// ever set by a real `mousemove`, which touch input never fires. Left
+		// unset, that check always saw a stale mouseY and reset dock_mouse_x to
+		// null on every touch, the instant this handler set it.
+		mouseY = event.clientY;
+
+		if (debug_dock) {
+			debug_pointer_count++;
+			debug_last_pointer_type = event.pointerType;
+			debug_finder_width =
+				document
+					.querySelector<HTMLImageElement>('.dock-open-app-button.finder img')
+					?.getBoundingClientRect().width ?? null;
+		}
+	}
+
+	function on_pointer_leave() {
+		dock_mouse_x = null;
+	}
+
+	function on_pointer_up(event: PointerEvent) {
+		// Mouse already fires its own native click; only touch/pen need a manual
+		// one, since a pointer that moved across several icons before lifting
+		// won't reliably fire a native click on the icon it ends up over.
+		if (event.pointerType === 'touch' || event.pointerType === 'pen') {
+			const target = document.elementFromPoint(event.clientX, event.clientY);
+			target?.closest<HTMLButtonElement>('button.dock-open-app-button')?.click();
+		}
+	}
+
+	function on_pointer_cancel() {
+		dock_mouse_x = null;
+	}
 
 	$effect(() => {
 		// Due to how pointer-events: none works, if dock auto opens, you move away, it won't close automatically.
@@ -56,8 +104,11 @@
 	<div
 		class="dock-el"
 		class:hidden={is_dock_hidden.value}
-		onmousemove={(event) => (dock_mouse_x = event.x)}
-		onmouseleave={() => (dock_mouse_x = null)}
+		onpointerdown={on_pointer_move}
+		onpointermove={on_pointer_move}
+		onpointerup={on_pointer_up}
+		onpointerleave={on_pointer_leave}
+		onpointercancel={on_pointer_cancel}
 	>
 		{#each Object.entries(apps_config).filter(([, config]) => config.show_in_dock) as [appID, config]}
 			{#if config.dock_breaks_before}
@@ -68,6 +119,16 @@
 		{/each}
 	</div>
 </section>
+
+{#if debug_dock}
+	<div class="dock-debug-hud">
+		pointer events: {debug_pointer_count} | type: {debug_last_pointer_type} | dock_mouse_x: {dock_mouse_x ??
+			'null'} | finder img width: {debug_finder_width ?? '—'} | vv.scale: {typeof visualViewport !==
+		'undefined'
+			? visualViewport?.scale
+			: '—'} | reduced_motion: {preferences.reduced_motion}
+	</div>
+{/if}
 
 <style>
 	.dock-container {
@@ -109,6 +170,8 @@
 
 		transition: transform 0.3s ease;
 
+		touch-action: none;
+
 		&:not(.hidden) {
 			pointer-events: auto;
 		}
@@ -143,6 +206,23 @@
 
 			z-index: -1;
 		}
+	}
+
+	.dock-debug-hud {
+		position: fixed;
+		top: 0;
+		left: 0;
+		right: 0;
+		z-index: 999999;
+
+		background: black;
+		color: lime;
+
+		font-size: 10px;
+		font-family: monospace;
+		padding: 4px;
+
+		pointer-events: none;
 	}
 
 	.divider {

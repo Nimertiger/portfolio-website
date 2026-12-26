@@ -42,6 +42,49 @@
 				),
 	);
 
+	let touch_start_x: number | null = null;
+	let touch_start_y: number | null = null;
+
+	const SWIPE_THRESHOLD = 50;
+
+	// Lets a finger swipe between Launchpad pages on touch devices, mirroring
+	// the pagination dots. Desktop mouse interaction is unaffected since these
+	// events never fire without a touchscreen.
+	function on_grid_touch_start(e: TouchEvent) {
+		const touch = e.touches[0];
+		if (!touch) return;
+		touch_start_x = touch.clientX;
+		touch_start_y = touch.clientY;
+	}
+
+	function on_grid_touch_end(e: TouchEvent) {
+		if (touch_start_x === null || touch_start_y === null) return;
+
+		const touch = e.changedTouches[0];
+		const start_x = touch_start_x;
+		const start_y = touch_start_y;
+		touch_start_x = null;
+		touch_start_y = null;
+
+		if (!touch || is_searching || page_count <= 1) return;
+
+		const delta_x = touch.clientX - start_x;
+		const delta_y = touch.clientY - start_y;
+
+		if (Math.abs(delta_x) < SWIPE_THRESHOLD || Math.abs(delta_x) < Math.abs(delta_y)) return;
+
+		current_page =
+			delta_x < 0 ? Math.min(current_page + 1, page_count - 1) : Math.max(current_page - 1, 0);
+	}
+
+	// Without a touchend, e.g. if the browser decided to take over the gesture
+	// itself (see touch-action: none below), the next swipe's delta would
+	// otherwise be computed from this stale start point.
+	function on_grid_touch_cancel() {
+		touch_start_x = null;
+		touch_start_y = null;
+	}
+
 	function close() {
 		is_launchpad_open.value = false;
 	}
@@ -122,7 +165,13 @@
 
 		<!-- svelte-ignore a11y_click_events_have_key_events -->
 		<!-- svelte-ignore a11y_no_static_element_interactions -->
-		<div class="grid" onclick={onBackdropClick}>
+		<div
+			class="grid"
+			onclick={onBackdropClick}
+			ontouchstart={on_grid_touch_start}
+			ontouchend={on_grid_touch_end}
+			ontouchcancel={on_grid_touch_cancel}
+		>
 			{#each visible_tiles as tile (tile.title)}
 				<LaunchpadTile {tile} />
 			{/each}
@@ -211,6 +260,15 @@
 			appearance: none;
 			-webkit-appearance: none;
 
+			/* type="search" still draws its own cancel/decoration buttons even with
+			   appearance: none above — those show up as a small square. */
+			&::-webkit-search-decoration,
+			&::-webkit-search-cancel-button,
+			&::-webkit-search-results-button,
+			&::-webkit-search-results-decoration {
+				display: none;
+			}
+
 			border: none;
 			background: transparent;
 			color: white;
@@ -225,11 +283,14 @@
 			&:focus,
 			&:focus-visible {
 				outline: none;
+				box-shadow: none;
 			}
 		}
 	}
 
 	.grid {
+		touch-action: none;
+
 		display: grid;
 		grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
 		gap: 1.5rem;

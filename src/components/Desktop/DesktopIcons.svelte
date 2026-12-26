@@ -13,6 +13,14 @@
 	function openArchDotfiles() {
 		window.open('https://github.com/Nimertiger/Dotfiles', '_blank', 'noopener,noreferrer');
 	}
+
+	function openLinkedIn() {
+		window.open(
+			'https://www.linkedin.com/in/mohamed-nimer-5aa51a244',
+			'_blank',
+			'noopener,noreferrer',
+		);
+	}
 </script>
 
 <div class="desktop-icons">
@@ -22,7 +30,11 @@
 	</button>
 
 	<button class="icon" onclick={() => openApp('university')} aria-label="Open University folder">
-		<img src="/app-icons/edu-notes/512.png" alt="" draggable="false" />
+		<img
+			src="/app-icons/university-better/Folder_University_BSTHd8quTk-103137499f_512x512x32.png"
+			alt=""
+			draggable="false"
+		/>
 		<span>University</span>
 	</button>
 
@@ -43,6 +55,15 @@
 	<button class="icon" onclick={openArchDotfiles} aria-label="Open Arch dotfiles on GitHub">
 		<img src="/app-icons/disk/256.png" alt="" draggable="false" />
 		<span>Arch</span>
+	</button>
+
+	<button class="icon" onclick={openLinkedIn} aria-label="Open LinkedIn profile">
+		<img
+			src="/app-icons/linkedin/LinkedIn__Alt__VhqcGlOg2Z_icns-d167dae377_256x256x32.png"
+			alt=""
+			draggable="false"
+		/>
+		<span>LinkedIn</span>
 	</button>
 </div>
 

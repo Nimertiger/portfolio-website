@@ -15,6 +15,7 @@
 
 	$effect(() => {
 		interval.value;
+		preferences.theme.scheme;
 
 		if (wallpapers_config[preferences.wallpaper.id].type === 'standalone') {
 			untrack(
@@ -31,11 +32,20 @@
 	});
 
 	function handleWallpaper() {
-		const date = new Date();
-		const hour = date.getHours();
-
 		const wallpaperTimestampsMap = wallpapers_config[preferences.wallpaper.id].timestamps.wallpaper;
 		const timestamps = Object.keys(wallpaperTimestampsMap);
+
+		// When the wallpaper doesn't drive the theme, the user picked the theme
+		// manually — so the photo shown should match that choice, not the literal
+		// clock (which is what the real hour would otherwise follow).
+		const themeTimestampsMap = wallpapers_config[preferences.wallpaper.id].timestamps.theme;
+		const hour = preferences.wallpaper.canControlTheme
+			? new Date().getHours()
+			: Number(
+					Object.entries(themeTimestampsMap).find(
+						([, scheme]) => scheme === preferences.theme.scheme,
+					)?.[0] ?? new Date().getHours(),
+				);
 
 		const minTimestamp = Math.min(...timestamps);
 		const maxTimestamp = Math.max(...timestamps);

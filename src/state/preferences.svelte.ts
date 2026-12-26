@@ -17,7 +17,7 @@ export const preferences = persisted('macos:preferences', {
 	reduced_motion: matchMedia('(prefers-reduced-motion)').matches,
 	pirate_cursor: false,
 	theme: {
-		scheme: matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light',
+		scheme: 'dark',
 		primaryColor: 'blue',
 	} as Theme,
 	wallpaper: {

@@ -14,10 +14,8 @@
 	</header>
 
 	<div class="content">
-		<div class="mark">✳</div>
-		<h1>Claude</h1>
-		<p>Claude can't be embedded here directly — Anthropic's site blocks being shown inside another page.</p>
-		<button class="launch" onclick={launchClaude}>Open Claude</button>
+		<img class="mark" src="/app-icons/claude/256.webp" alt="" draggable="false" />
+		<button class="launch" onclick={launchClaude} aria-label="Open Claude">Open Claude</button>
 	</div>
 </section>
 
@@ -60,35 +58,10 @@
 	}
 
 	.mark {
-		display: flex;
-		align-items: center;
-		justify-content: center;
-
-		width: 3.5rem;
-		height: 3.5rem;
-		border-radius: 1rem;
-
-		background-color: #da7756;
-		color: #1a1613;
-
-		font-size: 1.6rem;
-		font-weight: 700;
+		width: 6rem;
+		height: 6rem;
 
 		margin-bottom: 0.5rem;
-	}
-
-	h1 {
-		margin: 0;
-		font-size: 1.2rem;
-	}
-
-	p {
-		margin: 0;
-		max-width: 22rem;
-
-		color: hsla(0, 0%, 100%, 0.55);
-		font-size: 0.85rem;
-		line-height: 1.5;
 	}
 
 	.launch {

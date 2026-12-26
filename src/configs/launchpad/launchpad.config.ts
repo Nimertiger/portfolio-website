@@ -33,14 +33,14 @@ export const launchpad_tiles: LaunchpadTile[] = [
 	{
 		kind: 'app',
 		title: 'VS Code',
-		icon: '/app-icons/vscode/256.webp',
+		icon: '/app-icons/vscode-dark/VS_Code_2.0_HU2Yb9vSDQ_icns-819250e9aa_256x256x32.png',
 		keywords: 'vs code vscode editor visual studio code',
 		app_id: 'vscode',
 	},
 	{
 		kind: 'app',
 		title: 'App Store',
-		icon: '/app-icons/appstore/256.webp',
+		icon: '/app-icons/appstore-dark/App_Store_rrMstF1PhZ-d508cd312b_256x256x32.png',
 		keywords: 'app store appstore',
 		app_id: 'appstore',
 	},
@@ -110,7 +110,7 @@ export const launchpad_tiles: LaunchpadTile[] = [
 	{
 		kind: 'app',
 		title: 'University',
-		icon: '/app-icons/edu-notes/512.png',
+		icon: '/app-icons/university-better/Folder_University_BSTHd8quTk-103137499f_512x512x32.png',
 		keywords: 'university school coursework classes',
 		app_id: 'university',
 	},

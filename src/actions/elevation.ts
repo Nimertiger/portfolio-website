@@ -6,6 +6,7 @@ const z_index_config = {
 	dock: 80,
 	'dock-tooltip': 70,
 	launchpad: 65,
+	spotlight: 66,
 	'system-updates-available': 60,
 	'system-dialog': 90,
 	'menubar-menu-parent': 160,

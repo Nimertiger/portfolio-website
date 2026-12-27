@@ -1,6 +1,7 @@
 <script>
 	import Dock from '../Dock/Dock.svelte';
 	import Launchpad from '../Launchpad/Launchpad.svelte';
+	import Spotlight from '../Spotlight/Spotlight.svelte';
 	import TopBar from '../TopBar/TopBar.svelte';
 	import Wallpaper from '../apps/WallpaperApp/Wallpaper.svelte';
 	import BootupScreen from './BootupScreen.svelte';
@@ -54,6 +55,7 @@
 
 	<Wallpaper />
 	<Launchpad />
+	<Spotlight />
 	<BootupScreen />
 	<SystemUpdate />
 

@@ -6,6 +6,7 @@
 	import { fade } from 'svelte/transition';
 	import ActionCenterToggle from './ActionCenterToggle.svelte';
 	import MenuBar from './MenuBar.svelte';
+	import SpotlightToggle from './SpotlightToggle.svelte';
 	import TopBarTime from './TopBarTime.svelte';
 </script>
 
@@ -20,6 +21,7 @@
 		</div>
 	{/if}
 
+	<SpotlightToggle />
 	<ActionCenterToggle />
 
 	<button>

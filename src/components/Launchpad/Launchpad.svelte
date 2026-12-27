@@ -7,6 +7,7 @@
 	import { apps } from '🍎/state/apps.svelte.ts';
 	import { preferences } from '🍎/state/preferences.svelte.ts';
 	import { is_launchpad_open } from '🍎/state/launchpad.svelte.ts';
+	import { is_spotlight_open } from '🍎/state/spotlight.svelte.ts';
 	import LaunchpadTile from './LaunchpadTile.svelte';
 
 	const TILES_PER_PAGE = 16;
@@ -127,9 +128,13 @@
 		}
 	});
 
-	// Focus the search box every time Launchpad opens.
+	// Focus the search box every time Launchpad opens, and close Spotlight if it
+	// was open — the two overlays don't make sense open at the same time.
 	$effect(() => {
-		if (is_launchpad_open.value) search_input_el?.focus();
+		if (is_launchpad_open.value) {
+			untrack(() => (is_spotlight_open.value = false));
+			search_input_el?.focus();
+		}
 	});
 
 	// If a window gains focus while Launchpad is open — whether via a tile click above, or
